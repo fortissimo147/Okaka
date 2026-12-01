@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T08:00:27.653057+09:00",
+  "generated_at": "2026-12-01T20:15:19.303848+09:00",
   "dates": [
     "2026-03-06",
     "2026-03-27",
@@ -5040,15 +5040,6 @@
       ],
       "decreased": [
         {
-          "ticker": "9983",
-          "name": "ファーストリテイリング",
-          "delta": -50.0,
-          "delta_shares": -200.0,
-          "traded_value": 16580000,
-          "shares": 200.0,
-          "ratio": 0.4593
-        },
-        {
           "ticker": "8035",
           "name": "東京エレクトロン",
           "delta": -50.0,
@@ -5056,6 +5047,15 @@
           "traded_value": 14528000,
           "shares": 200.0,
           "ratio": 0.4024
+        },
+        {
+          "ticker": "9983",
+          "name": "ファーストリテイリング",
+          "delta": -50.0,
+          "delta_shares": -200.0,
+          "traded_value": 16580000,
+          "shares": 200.0,
+          "ratio": 0.4593
         },
         {
           "ticker": "6857",
@@ -10939,15 +10939,6 @@
       ],
       "decreased": [
         {
-          "ticker": "8015",
-          "name": "豊田通商",
-          "delta": -25.0,
-          "delta_shares": -1000.0,
-          "traded_value": 7209000,
-          "shares": 3000.0,
-          "ratio": 0.5275
-        },
-        {
           "ticker": "9766",
           "name": "コナミグループ",
           "delta": -25.0,
@@ -10955,6 +10946,15 @@
           "traded_value": 2233000,
           "shares": 300.0,
           "ratio": 0.1634
+        },
+        {
+          "ticker": "8015",
+          "name": "豊田通商",
+          "delta": -25.0,
+          "delta_shares": -1000.0,
+          "traded_value": 7209000,
+          "shares": 3000.0,
+          "ratio": 0.5275
         },
         {
           "ticker": "8053",
