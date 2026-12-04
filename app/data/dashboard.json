@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:00:09.050054+09:00",
+  "generated_at": "2026-12-04T20:18:31.548549+09:00",
   "dates": [
     "2026-03-06",
     "2026-03-27",
@@ -8715,15 +8715,6 @@
           "ratio": 0.6461
         },
         {
-          "ticker": "4684",
-          "name": "オービック",
-          "delta": -25.0,
-          "delta_shares": -2700.0,
-          "traded_value": 12889800,
-          "shares": 8100.0,
-          "ratio": 1.0213
-        },
-        {
           "ticker": "9984",
           "name": "ソフトバンクグループ",
           "delta": -25.0,
@@ -8731,6 +8722,15 @@
           "traded_value": 19103100,
           "shares": 11100.0,
           "ratio": 1.5136
+        },
+        {
+          "ticker": "4684",
+          "name": "オービック",
+          "delta": -25.0,
+          "delta_shares": -2700.0,
+          "traded_value": 12889800,
+          "shares": 8100.0,
+          "ratio": 1.0213
         },
         {
           "ticker": "4063",
@@ -10942,15 +10942,6 @@
       ],
       "decreased": [
         {
-          "ticker": "8015",
-          "name": "豊田通商",
-          "delta": -25.0,
-          "delta_shares": -1000.0,
-          "traded_value": 7209000,
-          "shares": 3000.0,
-          "ratio": 0.5275
-        },
-        {
           "ticker": "9766",
           "name": "コナミグループ",
           "delta": -25.0,
@@ -10958,6 +10949,15 @@
           "traded_value": 2233000,
           "shares": 300.0,
           "ratio": 0.1634
+        },
+        {
+          "ticker": "8015",
+          "name": "豊田通商",
+          "delta": -25.0,
+          "delta_shares": -1000.0,
+          "traded_value": 7209000,
+          "shares": 3000.0,
+          "ratio": 0.5275
         },
         {
           "ticker": "8053",
@@ -11504,15 +11504,6 @@
           "ratio": 1.6084
         },
         {
-          "ticker": "285A",
-          "name": "キオクシアホールディングス",
-          "delta": 9.09,
-          "delta_shares": 1000.0,
-          "traded_value": 13375000,
-          "shares": 12000.0,
-          "ratio": 3.9509
-        },
-        {
           "ticker": "6954",
           "name": "ファナック",
           "delta": 9.09,
@@ -11520,6 +11511,15 @@
           "traded_value": 7783100,
           "shares": 15600.0,
           "ratio": 2.2991
+        },
+        {
+          "ticker": "285A",
+          "name": "キオクシアホールディングス",
+          "delta": 9.09,
+          "delta_shares": 1000.0,
+          "traded_value": 13375000,
+          "shares": 12000.0,
+          "ratio": 3.9509
         }
       ],
       "decreased": [
