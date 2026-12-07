@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:59:53.506925+09:00",
+  "generated_at": "2026-12-07T12:49:59.767268+09:00",
   "dates": [
     "2026-03-06",
     "2026-03-27",
@@ -5506,15 +5506,6 @@
       ],
       "increased": [
         {
-          "ticker": "8053",
-          "name": "住友商事",
-          "delta": 300.0,
-          "delta_shares": 19500.0,
-          "traded_value": 30229875,
-          "shares": 26000.0,
-          "ratio": 1.1
-        },
-        {
           "ticker": "5802",
           "name": "住友電気工業",
           "delta": 300.0,
@@ -5522,6 +5513,15 @@
           "traded_value": 6265875,
           "shares": 2800.0,
           "ratio": 0.228
+        },
+        {
+          "ticker": "8053",
+          "name": "住友商事",
+          "delta": 300.0,
+          "delta_shares": 19500.0,
+          "traded_value": 30229875,
+          "shares": 26000.0,
+          "ratio": 1.1
         },
         {
           "ticker": "7846",
@@ -10943,15 +10943,6 @@
       ],
       "decreased": [
         {
-          "ticker": "8015",
-          "name": "豊田通商",
-          "delta": -25.0,
-          "delta_shares": -1000.0,
-          "traded_value": 7209000,
-          "shares": 3000.0,
-          "ratio": 0.5275
-        },
-        {
           "ticker": "9766",
           "name": "コナミグループ",
           "delta": -25.0,
@@ -10959,6 +10950,15 @@
           "traded_value": 2233000,
           "shares": 300.0,
           "ratio": 0.1634
+        },
+        {
+          "ticker": "8015",
+          "name": "豊田通商",
+          "delta": -25.0,
+          "delta_shares": -1000.0,
+          "traded_value": 7209000,
+          "shares": 3000.0,
+          "ratio": 0.5275
         },
         {
           "ticker": "8053",
@@ -14805,15 +14805,6 @@
           "ratio": 1.811
         },
         {
-          "ticker": "7202",
-          "name": "いすゞ自動車",
-          "delta": 6.56,
-          "delta_shares": 3300.0,
-          "traded_value": 6816150,
-          "shares": 53600.0,
-          "ratio": 3.0636
-        },
-        {
           "ticker": "5423",
           "name": "東京製鐵",
           "delta": 6.56,
@@ -14821,6 +14812,15 @@
           "traded_value": 3542700,
           "shares": 34100.0,
           "ratio": 1.5919
+        },
+        {
+          "ticker": "7202",
+          "name": "いすゞ自動車",
+          "delta": 6.56,
+          "delta_shares": 3300.0,
+          "traded_value": 6816150,
+          "shares": 53600.0,
+          "ratio": 3.0636
         },
         {
           "ticker": "6758",
