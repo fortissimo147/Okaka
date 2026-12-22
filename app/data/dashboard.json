@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:00:00.557113+09:00",
+  "generated_at": "2026-12-22T12:34:11.833819+09:00",
   "dates": [
     "2026-03-06",
     "2026-03-27",
@@ -5055,15 +5055,6 @@
       ],
       "decreased": [
         {
-          "ticker": "9983",
-          "name": "ファーストリテイリング",
-          "delta": -50.0,
-          "delta_shares": -200.0,
-          "traded_value": 16580000,
-          "shares": 200.0,
-          "ratio": 0.4593
-        },
-        {
           "ticker": "8035",
           "name": "東京エレクトロン",
           "delta": -50.0,
@@ -5071,6 +5062,15 @@
           "traded_value": 14528000,
           "shares": 200.0,
           "ratio": 0.4024
+        },
+        {
+          "ticker": "9983",
+          "name": "ファーストリテイリング",
+          "delta": -50.0,
+          "delta_shares": -200.0,
+          "traded_value": 16580000,
+          "shares": 200.0,
+          "ratio": 0.4593
         },
         {
           "ticker": "6857",
@@ -10954,15 +10954,6 @@
       ],
       "decreased": [
         {
-          "ticker": "8015",
-          "name": "豊田通商",
-          "delta": -25.0,
-          "delta_shares": -1000.0,
-          "traded_value": 7209000,
-          "shares": 3000.0,
-          "ratio": 0.5275
-        },
-        {
           "ticker": "9766",
           "name": "コナミグループ",
           "delta": -25.0,
@@ -10970,6 +10961,15 @@
           "traded_value": 2233000,
           "shares": 300.0,
           "ratio": 0.1634
+        },
+        {
+          "ticker": "8015",
+          "name": "豊田通商",
+          "delta": -25.0,
+          "delta_shares": -1000.0,
+          "traded_value": 7209000,
+          "shares": 3000.0,
+          "ratio": 0.5275
         },
         {
           "ticker": "8053",
@@ -11516,15 +11516,6 @@
           "ratio": 1.6084
         },
         {
-          "ticker": "6954",
-          "name": "ファナック",
-          "delta": 9.09,
-          "delta_shares": 1300.0,
-          "traded_value": 7783100,
-          "shares": 15600.0,
-          "ratio": 2.2991
-        },
-        {
           "ticker": "285A",
           "name": "キオクシアホールディングス",
           "delta": 9.09,
@@ -11532,6 +11523,15 @@
           "traded_value": 13375000,
           "shares": 12000.0,
           "ratio": 3.9509
+        },
+        {
+          "ticker": "6954",
+          "name": "ファナック",
+          "delta": 9.09,
+          "delta_shares": 1300.0,
+          "traded_value": 7783100,
+          "shares": 15600.0,
+          "ratio": 2.2991
         }
       ],
       "decreased": [
@@ -14816,15 +14816,6 @@
           "ratio": 1.811
         },
         {
-          "ticker": "7202",
-          "name": "いすゞ自動車",
-          "delta": 6.56,
-          "delta_shares": 3300.0,
-          "traded_value": 6816150,
-          "shares": 53600.0,
-          "ratio": 3.0636
-        },
-        {
           "ticker": "5423",
           "name": "東京製鐵",
           "delta": 6.56,
@@ -14832,6 +14823,15 @@
           "traded_value": 3542700,
           "shares": 34100.0,
           "ratio": 1.5919
+        },
+        {
+          "ticker": "7202",
+          "name": "いすゞ自動車",
+          "delta": 6.56,
+          "delta_shares": 3300.0,
+          "traded_value": 6816150,
+          "shares": 53600.0,
+          "ratio": 3.0636
         },
         {
           "ticker": "6758",
