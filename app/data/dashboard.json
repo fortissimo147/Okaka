@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T08:00:04.424429+09:00",
+  "generated_at": "2026-12-30T12:04:06.409219+09:00",
   "dates": [
     "2026-03-06",
     "2026-03-27",
@@ -5060,15 +5060,6 @@
       ],
       "decreased": [
         {
-          "ticker": "9983",
-          "name": "ファーストリテイリング",
-          "delta": -50.0,
-          "delta_shares": -200.0,
-          "traded_value": 16580000,
-          "shares": 200.0,
-          "ratio": 0.4593
-        },
-        {
           "ticker": "8035",
           "name": "東京エレクトロン",
           "delta": -50.0,
@@ -5076,6 +5067,15 @@
           "traded_value": 14528000,
           "shares": 200.0,
           "ratio": 0.4024
+        },
+        {
+          "ticker": "9983",
+          "name": "ファーストリテイリング",
+          "delta": -50.0,
+          "delta_shares": -200.0,
+          "traded_value": 16580000,
+          "shares": 200.0,
+          "ratio": 0.4593
         },
         {
           "ticker": "6857",
@@ -9348,15 +9348,6 @@
           "ratio": 1.3171
         },
         {
-          "ticker": "9983",
-          "name": "ファーストリテイリング",
-          "delta": 100.0,
-          "delta_shares": 100.0,
-          "traded_value": 6686000,
-          "shares": 200.0,
-          "ratio": 0.352
-        },
-        {
           "ticker": "6857",
           "name": "アドバンテスト",
           "delta": 100.0,
@@ -9364,6 +9355,15 @@
           "traded_value": 16420000,
           "shares": 1000.0,
           "ratio": 0.8644
+        },
+        {
+          "ticker": "9983",
+          "name": "ファーストリテイリング",
+          "delta": 100.0,
+          "delta_shares": 100.0,
+          "traded_value": 6686000,
+          "shares": 200.0,
+          "ratio": 0.352
         },
         {
           "ticker": "4666",
@@ -10959,15 +10959,6 @@
       ],
       "decreased": [
         {
-          "ticker": "8015",
-          "name": "豊田通商",
-          "delta": -25.0,
-          "delta_shares": -1000.0,
-          "traded_value": 7209000,
-          "shares": 3000.0,
-          "ratio": 0.5275
-        },
-        {
           "ticker": "9766",
           "name": "コナミグループ",
           "delta": -25.0,
@@ -10975,6 +10966,15 @@
           "traded_value": 2233000,
           "shares": 300.0,
           "ratio": 0.1634
+        },
+        {
+          "ticker": "8015",
+          "name": "豊田通商",
+          "delta": -25.0,
+          "delta_shares": -1000.0,
+          "traded_value": 7209000,
+          "shares": 3000.0,
+          "ratio": 0.5275
         },
         {
           "ticker": "8053",
@@ -11521,15 +11521,6 @@
           "ratio": 1.6084
         },
         {
-          "ticker": "6954",
-          "name": "ファナック",
-          "delta": 9.09,
-          "delta_shares": 1300.0,
-          "traded_value": 7783100,
-          "shares": 15600.0,
-          "ratio": 2.2991
-        },
-        {
           "ticker": "285A",
           "name": "キオクシアホールディングス",
           "delta": 9.09,
@@ -11537,6 +11528,15 @@
           "traded_value": 13375000,
           "shares": 12000.0,
           "ratio": 3.9509
+        },
+        {
+          "ticker": "6954",
+          "name": "ファナック",
+          "delta": 9.09,
+          "delta_shares": 1300.0,
+          "traded_value": 7783100,
+          "shares": 15600.0,
+          "ratio": 2.2991
         }
       ],
       "decreased": [
@@ -16258,15 +16258,6 @@
           "ratio": 0.2634
         },
         {
-          "ticker": "6098",
-          "name": "リクルートホールディングス",
-          "delta": -31.58,
-          "delta_shares": -1200.0,
-          "traded_value": 19548000,
-          "shares": 2600.0,
-          "ratio": 1.161
-        },
-        {
           "ticker": "8015",
           "name": "豊田通商",
           "delta": -31.58,
@@ -16274,6 +16265,15 @@
           "traded_value": 3747600,
           "shares": 1300.0,
           "ratio": 0.2226
+        },
+        {
+          "ticker": "6098",
+          "name": "リクルートホールディングス",
+          "delta": -31.58,
+          "delta_shares": -1200.0,
+          "traded_value": 19548000,
+          "shares": 2600.0,
+          "ratio": 1.161
         },
         {
           "ticker": "5631",
