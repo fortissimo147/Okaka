@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T08:00:04.424429+09:00",
+  "generated_at": "2026-12-30T10:45:22.334151+09:00",
   "dates": [
     "2026-03-06",
     "2026-03-27",
@@ -183,6 +183,7 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
+    "2026-12-24",
     "2026-12-25",
     "2026-12-28",
     "2026-12-29",
@@ -8732,15 +8733,6 @@
           "ratio": 0.6461
         },
         {
-          "ticker": "9984",
-          "name": "ソフトバンクグループ",
-          "delta": -25.0,
-          "delta_shares": -3700.0,
-          "traded_value": 19103100,
-          "shares": 11100.0,
-          "ratio": 1.5136
-        },
-        {
           "ticker": "4684",
           "name": "オービック",
           "delta": -25.0,
@@ -8748,6 +8740,15 @@
           "traded_value": 12889800,
           "shares": 8100.0,
           "ratio": 1.0213
+        },
+        {
+          "ticker": "9984",
+          "name": "ソフトバンクグループ",
+          "delta": -25.0,
+          "delta_shares": -3700.0,
+          "traded_value": 19103100,
+          "shares": 11100.0,
+          "ratio": 1.5136
         },
         {
           "ticker": "4063",
@@ -9348,15 +9349,6 @@
           "ratio": 1.3171
         },
         {
-          "ticker": "9983",
-          "name": "ファーストリテイリング",
-          "delta": 100.0,
-          "delta_shares": 100.0,
-          "traded_value": 6686000,
-          "shares": 200.0,
-          "ratio": 0.352
-        },
-        {
           "ticker": "6857",
           "name": "アドバンテスト",
           "delta": 100.0,
@@ -9364,6 +9356,15 @@
           "traded_value": 16420000,
           "shares": 1000.0,
           "ratio": 0.8644
+        },
+        {
+          "ticker": "9983",
+          "name": "ファーストリテイリング",
+          "delta": 100.0,
+          "delta_shares": 100.0,
+          "traded_value": 6686000,
+          "shares": 200.0,
+          "ratio": 0.352
         },
         {
           "ticker": "4666",
@@ -10959,15 +10960,6 @@
       ],
       "decreased": [
         {
-          "ticker": "8015",
-          "name": "豊田通商",
-          "delta": -25.0,
-          "delta_shares": -1000.0,
-          "traded_value": 7209000,
-          "shares": 3000.0,
-          "ratio": 0.5275
-        },
-        {
           "ticker": "9766",
           "name": "コナミグループ",
           "delta": -25.0,
@@ -10975,6 +10967,15 @@
           "traded_value": 2233000,
           "shares": 300.0,
           "ratio": 0.1634
+        },
+        {
+          "ticker": "8015",
+          "name": "豊田通商",
+          "delta": -25.0,
+          "delta_shares": -1000.0,
+          "traded_value": 7209000,
+          "shares": 3000.0,
+          "ratio": 0.5275
         },
         {
           "ticker": "8053",
@@ -11521,15 +11522,6 @@
           "ratio": 1.6084
         },
         {
-          "ticker": "6954",
-          "name": "ファナック",
-          "delta": 9.09,
-          "delta_shares": 1300.0,
-          "traded_value": 7783100,
-          "shares": 15600.0,
-          "ratio": 2.2991
-        },
-        {
           "ticker": "285A",
           "name": "キオクシアホールディングス",
           "delta": 9.09,
@@ -11537,6 +11529,15 @@
           "traded_value": 13375000,
           "shares": 12000.0,
           "ratio": 3.9509
+        },
+        {
+          "ticker": "6954",
+          "name": "ファナック",
+          "delta": 9.09,
+          "delta_shares": 1300.0,
+          "traded_value": 7783100,
+          "shares": 15600.0,
+          "ratio": 2.2991
         }
       ],
       "decreased": [
@@ -14821,15 +14822,6 @@
           "ratio": 1.811
         },
         {
-          "ticker": "5423",
-          "name": "東京製鐵",
-          "delta": 6.56,
-          "delta_shares": 2100.0,
-          "traded_value": 3542700,
-          "shares": 34100.0,
-          "ratio": 1.5919
-        },
-        {
           "ticker": "7202",
           "name": "いすゞ自動車",
           "delta": 6.56,
@@ -14837,6 +14829,15 @@
           "traded_value": 6816150,
           "shares": 53600.0,
           "ratio": 3.0636
+        },
+        {
+          "ticker": "5423",
+          "name": "東京製鐵",
+          "delta": 6.56,
+          "delta_shares": 2100.0,
+          "traded_value": 3542700,
+          "shares": 34100.0,
+          "ratio": 1.5919
         },
         {
           "ticker": "6758",
@@ -16126,6 +16127,204 @@
       ]
     },
     {
+      "date": "2026-12-24",
+      "new": [],
+      "removed": [],
+      "increased": [
+        {
+          "ticker": "6367",
+          "name": "ダイキン工業",
+          "delta": 13.33,
+          "delta_shares": 200.0,
+          "traded_value": 4688000,
+          "shares": 1700.0,
+          "ratio": 1.1251
+        },
+        {
+          "ticker": "4568",
+          "name": "第一三共",
+          "delta": 13.24,
+          "delta_shares": 4700.0,
+          "traded_value": 14147000,
+          "shares": 40200.0,
+          "ratio": 3.4164
+        },
+        {
+          "ticker": "3563",
+          "name": "ＦＯＯＤ　＆　ＬＩＦＥ　ＣＯＭＰＡＮＩＥＳ",
+          "delta": 13.04,
+          "delta_shares": 900.0,
+          "traded_value": 4316400,
+          "shares": 7800.0,
+          "ratio": 1.0562
+        },
+        {
+          "ticker": "4519",
+          "name": "中外製薬",
+          "delta": 8.15,
+          "delta_shares": 1100.0,
+          "traded_value": 7976100,
+          "shares": 14600.0,
+          "ratio": 2.989
+        },
+        {
+          "ticker": "7936",
+          "name": "アシックス",
+          "delta": 4.75,
+          "delta_shares": 1500.0,
+          "traded_value": 5839500,
+          "shares": 33100.0,
+          "ratio": 3.6382
+        }
+      ],
+      "decreased": [
+        {
+          "ticker": "8035",
+          "name": "東京エレクトロン",
+          "delta": -85.71,
+          "delta_shares": -600.0,
+          "traded_value": 4836600,
+          "shares": 100.0,
+          "ratio": 0.0228
+        },
+        {
+          "ticker": "5334",
+          "name": "日本特殊陶業",
+          "delta": -68.25,
+          "delta_shares": -4300.0,
+          "traded_value": 16555000,
+          "shares": 2000.0,
+          "ratio": 0.2174
+        },
+        {
+          "ticker": "8001",
+          "name": "伊藤忠商事",
+          "delta": -59.76,
+          "delta_shares": -4900.0,
+          "traded_value": 11431700,
+          "shares": 3300.0,
+          "ratio": 0.2174
+        },
+        {
+          "ticker": "6857",
+          "name": "アドバンテスト",
+          "delta": -50.0,
+          "delta_shares": -100.0,
+          "traded_value": 2715500,
+          "shares": 100.0,
+          "ratio": 0.0767
+        },
+        {
+          "ticker": "8306",
+          "name": "三菱ＵＦＪフィナンシャル・グループ",
+          "delta": -43.18,
+          "delta_shares": -3800.0,
+          "traded_value": 11514000,
+          "shares": 5000.0,
+          "ratio": 0.4277
+        },
+        {
+          "ticker": "4684",
+          "name": "オービック",
+          "delta": -42.52,
+          "delta_shares": -5400.0,
+          "traded_value": 36698400,
+          "shares": 7300.0,
+          "ratio": 1.4007
+        },
+        {
+          "ticker": "6981",
+          "name": "村田製作所",
+          "delta": -33.33,
+          "delta_shares": -900.0,
+          "traded_value": 4779900,
+          "shares": 1800.0,
+          "ratio": 0.2699
+        },
+        {
+          "ticker": "8015",
+          "name": "豊田通商",
+          "delta": -31.58,
+          "delta_shares": -600.0,
+          "traded_value": 3719400,
+          "shares": 1300.0,
+          "ratio": 0.2275
+        },
+        {
+          "ticker": "6098",
+          "name": "リクルートホールディングス",
+          "delta": -31.58,
+          "delta_shares": -1200.0,
+          "traded_value": 19662000,
+          "shares": 2600.0,
+          "ratio": 1.2028
+        },
+        {
+          "ticker": "4022",
+          "name": "ラサ工業",
+          "delta": -15.32,
+          "delta_shares": -1900.0,
+          "traded_value": 2745500,
+          "shares": 10500.0,
+          "ratio": 0.4284
+        },
+        {
+          "ticker": "4919",
+          "name": "ミルボン",
+          "delta": -14.46,
+          "delta_shares": -2400.0,
+          "traded_value": 9012000,
+          "shares": 14200.0,
+          "ratio": 1.5055
+        },
+        {
+          "ticker": "8053",
+          "name": "住友商事",
+          "delta": -11.23,
+          "delta_shares": -3200.0,
+          "traded_value": 5254400,
+          "shares": 25300.0,
+          "ratio": 1.1729
+        },
+        {
+          "ticker": "8766",
+          "name": "東京海上ホールディングス",
+          "delta": -10.55,
+          "delta_shares": -5000.0,
+          "traded_value": 2897000,
+          "shares": 42400.0,
+          "ratio": 0.6936
+        },
+        {
+          "ticker": "6480",
+          "name": "日本トムソン",
+          "delta": -8.27,
+          "delta_shares": -1100.0,
+          "traded_value": 1878800,
+          "shares": 12200.0,
+          "ratio": 0.5883
+        },
+        {
+          "ticker": "1605",
+          "name": "ＩＮＰＥＸ",
+          "delta": -4.31,
+          "delta_shares": -1100.0,
+          "traded_value": 3720200,
+          "shares": 24400.0,
+          "ratio": 2.3299
+        },
+        {
+          "ticker": "4543",
+          "name": "テルモ",
+          "delta": -3.08,
+          "delta_shares": -1200.0,
+          "traded_value": 3255000,
+          "shares": 37800.0,
+          "ratio": 2.8949
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "new": [
         {
@@ -16146,135 +16345,9 @@
           "traded_value": 54428000,
           "shares": 3300.0,
           "ratio": 2.2379
-        },
-        {
-          "ticker": "6367",
-          "name": "ダイキン工業",
-          "delta": 13.33,
-          "delta_shares": 200.0,
-          "traded_value": 4676000,
-          "shares": 1700.0,
-          "ratio": 1.0895
-        },
-        {
-          "ticker": "4568",
-          "name": "第一三共",
-          "delta": 13.24,
-          "delta_shares": 4700.0,
-          "traded_value": 14391400,
-          "shares": 40200.0,
-          "ratio": 3.3741
-        },
-        {
-          "ticker": "3563",
-          "name": "ＦＯＯＤ　＆　ＬＩＦＥ　ＣＯＭＰＡＮＩＥＳ",
-          "delta": 13.04,
-          "delta_shares": 900.0,
-          "traded_value": 4320000,
-          "shares": 7800.0,
-          "ratio": 1.0263
-        },
-        {
-          "ticker": "4519",
-          "name": "中外製薬",
-          "delta": 8.15,
-          "delta_shares": 1100.0,
-          "traded_value": 8000300,
-          "shares": 14600.0,
-          "ratio": 2.9106
-        },
-        {
-          "ticker": "7936",
-          "name": "アシックス",
-          "delta": 4.75,
-          "delta_shares": 1500.0,
-          "traded_value": 5964000,
-          "shares": 33100.0,
-          "ratio": 3.6074
         }
       ],
       "decreased": [
-        {
-          "ticker": "8035",
-          "name": "東京エレクトロン",
-          "delta": -85.71,
-          "delta_shares": -600.0,
-          "traded_value": 4899000,
-          "shares": 100.0,
-          "ratio": 0.0224
-        },
-        {
-          "ticker": "5334",
-          "name": "日本特殊陶業",
-          "delta": -68.25,
-          "delta_shares": -4300.0,
-          "traded_value": 16920500,
-          "shares": 2000.0,
-          "ratio": 0.2157
-        },
-        {
-          "ticker": "8001",
-          "name": "伊藤忠商事",
-          "delta": -59.76,
-          "delta_shares": -4900.0,
-          "traded_value": 11436600,
-          "shares": 3300.0,
-          "ratio": 0.2111
-        },
-        {
-          "ticker": "6857",
-          "name": "アドバンテスト",
-          "delta": -50.0,
-          "delta_shares": -100.0,
-          "traded_value": 2722500,
-          "shares": 100.0,
-          "ratio": 0.0746
-        },
-        {
-          "ticker": "8306",
-          "name": "三菱ＵＦＪフィナンシャル・グループ",
-          "delta": -43.18,
-          "delta_shares": -3800.0,
-          "traded_value": 11631800,
-          "shares": 5000.0,
-          "ratio": 0.4195
-        },
-        {
-          "ticker": "4684",
-          "name": "オービック",
-          "delta": -42.52,
-          "delta_shares": -5400.0,
-          "traded_value": 36487800,
-          "shares": 7300.0,
-          "ratio": 1.3521
-        },
-        {
-          "ticker": "6981",
-          "name": "村田製作所",
-          "delta": -33.33,
-          "delta_shares": -900.0,
-          "traded_value": 4805100,
-          "shares": 1800.0,
-          "ratio": 0.2634
-        },
-        {
-          "ticker": "6098",
-          "name": "リクルートホールディングス",
-          "delta": -31.58,
-          "delta_shares": -1200.0,
-          "traded_value": 19548000,
-          "shares": 2600.0,
-          "ratio": 1.161
-        },
-        {
-          "ticker": "8015",
-          "name": "豊田通商",
-          "delta": -31.58,
-          "delta_shares": -600.0,
-          "traded_value": 3747600,
-          "shares": 1300.0,
-          "ratio": 0.2226
-        },
         {
           "ticker": "5631",
           "name": "日本製鋼所",
@@ -16283,69 +16356,6 @@
           "traded_value": 17229800,
           "shares": 10300.0,
           "ratio": 1.5692
-        },
-        {
-          "ticker": "4022",
-          "name": "ラサ工業",
-          "delta": -15.32,
-          "delta_shares": -1900.0,
-          "traded_value": 2889900,
-          "shares": 10500.0,
-          "ratio": 0.4378
-        },
-        {
-          "ticker": "4919",
-          "name": "ミルボン",
-          "delta": -14.46,
-          "delta_shares": -2400.0,
-          "traded_value": 9084000,
-          "shares": 14200.0,
-          "ratio": 1.4732
-        },
-        {
-          "ticker": "8053",
-          "name": "住友商事",
-          "delta": -11.23,
-          "delta_shares": -3200.0,
-          "traded_value": 5332800,
-          "shares": 25300.0,
-          "ratio": 1.1557
-        },
-        {
-          "ticker": "8766",
-          "name": "東京海上ホールディングス",
-          "delta": -10.55,
-          "delta_shares": -5000.0,
-          "traded_value": 2898000,
-          "shares": 42400.0,
-          "ratio": 0.6736
-        },
-        {
-          "ticker": "6480",
-          "name": "日本トムソン",
-          "delta": -8.27,
-          "delta_shares": -1100.0,
-          "traded_value": 1966800,
-          "shares": 12200.0,
-          "ratio": 0.5979
-        },
-        {
-          "ticker": "1605",
-          "name": "ＩＮＰＥＸ",
-          "delta": -4.31,
-          "delta_shares": -1100.0,
-          "traded_value": 3718000,
-          "shares": 24400.0,
-          "ratio": 2.2606
-        },
-        {
-          "ticker": "4543",
-          "name": "テルモ",
-          "delta": -3.08,
-          "delta_shares": -1200.0,
-          "traded_value": 3286200,
-          "shares": 37800.0,
-          "ratio": 2.8374
         }
       ]
     },
@@ -17642,6 +17652,12 @@
           "price": 2356.5
         },
         {
+          "date": "2026-12-24",
+          "ratio": 6.8795,
+          "shares": 105800.0,
+          "price": 2303.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 6.7194,
           "shares": 105800.0,
@@ -18762,6 +18778,12 @@
           "ratio": 5.9944,
           "shares": 24000.0,
           "price": 9150.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 6.2273,
+          "shares": 24000.0,
+          "price": 9190.0
         },
         {
           "date": "2026-12-25",
@@ -19886,6 +19908,12 @@
           "price": 3573.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 5.3085,
+          "shares": 52300.0,
+          "price": 3595.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 5.0907,
           "shares": 52300.0,
@@ -21006,6 +21034,12 @@
           "ratio": 3.8705,
           "shares": 33300.0,
           "price": 4258.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 4.0071,
+          "shares": 33300.0,
+          "price": 4262.0
         },
         {
           "date": "2026-12-25",
@@ -22130,6 +22164,12 @@
           "price": 15600.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 3.4547,
+          "shares": 8000.0,
+          "price": 15295.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 3.4329,
           "shares": 8000.0,
@@ -23250,6 +23290,12 @@
           "ratio": 3.3666,
           "shares": 31600.0,
           "price": 3903.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 3.6382,
+          "shares": 33100.0,
+          "price": 3893.0
         },
         {
           "date": "2026-12-25",
@@ -24374,6 +24420,12 @@
           "price": 2187.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 3.5438,
+          "shares": 57000.0,
+          "price": 2202.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 3.4936,
           "shares": 57000.0,
@@ -25494,6 +25546,12 @@
           "ratio": 2.9052,
           "shares": 35500.0,
           "price": 2998.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 3.4164,
+          "shares": 40200.0,
+          "price": 3010.0
         },
         {
           "date": "2026-12-25",
@@ -26618,6 +26676,12 @@
           "price": 4104.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 3.3039,
+          "shares": 28900.0,
+          "price": 4049.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 3.2669,
           "shares": 28900.0,
@@ -27738,6 +27802,12 @@
           "ratio": 3.3146,
           "shares": 23800.0,
           "price": 5102.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 3.4056,
+          "shares": 23800.0,
+          "price": 5068.0
         },
         {
           "date": "2026-12-25",
@@ -28862,6 +28932,12 @@
           "price": 7322.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 2.989,
+          "shares": 14600.0,
+          "price": 7251.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 2.9106,
           "shares": 14600.0,
@@ -29982,6 +30058,12 @@
           "ratio": 2.8094,
           "shares": 39000.0,
           "price": 2639.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 2.8949,
+          "shares": 37800.0,
+          "price": 2712.5
         },
         {
           "date": "2026-12-25",
@@ -31106,6 +31188,12 @@
           "price": 3688.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 2.7384,
+          "shares": 26500.0,
+          "price": 3660.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 2.6731,
           "shares": 26500.0,
@@ -32226,6 +32314,12 @@
           "ratio": 0.7493,
           "shares": 1100.0,
           "price": 24955.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 0.7665,
+          "shares": 1100.0,
+          "price": 24680.0
         },
         {
           "date": "2026-12-25",
@@ -33350,6 +33444,12 @@
           "price": 5896.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 2.419,
+          "shares": 14800.0,
+          "price": 5789.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 2.3842,
           "shares": 14800.0,
@@ -34470,6 +34570,12 @@
           "ratio": 2.3151,
           "shares": 25500.0,
           "price": 3326.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 2.3299,
+          "shares": 24400.0,
+          "price": 3382.0
         },
         {
           "date": "2026-12-25",
@@ -35594,6 +35700,12 @@
           "price": 2886.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 2.0174,
+          "shares": 24600.0,
+          "price": 2904.5
+        },
+        {
           "date": "2026-12-25",
           "ratio": 1.9825,
           "shares": 24600.0,
@@ -36714,6 +36826,12 @@
           "ratio": 1.9907,
           "shares": 43800.0,
           "price": 1665.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 2.0491,
+          "shares": 43800.0,
+          "price": 1657.0
         },
         {
           "date": "2026-12-25",
@@ -37838,6 +37956,12 @@
           "price": 6154.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 2.1466,
+          "shares": 12600.0,
+          "price": 6034.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 2.1524,
           "shares": 12600.0,
@@ -38960,6 +39084,12 @@
           "price": 2716.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 1.9312,
+          "shares": 25700.0,
+          "price": 2661.5
+        },
+        {
           "date": "2026-12-25",
           "ratio": 1.8922,
           "shares": 25700.0,
@@ -39055,9 +39185,9 @@
       "value": 129685800,
       "delta": -0.0028,
       "is_new": false,
-      "avg_cost": 4221.88,
-      "unrealized": -10058419,
-      "unrealized_pct": -7.2
+      "avg_cost": 4218.12,
+      "unrealized": -9933919,
+      "unrealized_pct": -7.11
     },
     {
       "ticker": "7202",
@@ -39079,9 +39209,9 @@
       "value": 123012000,
       "delta": -0.0969,
       "is_new": false,
-      "avg_cost": 2879.19,
-      "unrealized": 5541103,
-      "unrealized_pct": 4.72
+      "avg_cost": 2873.2,
+      "unrealized": 5785503,
+      "unrealized_pct": 4.94
     },
     {
       "ticker": "6702",
@@ -39115,9 +39245,9 @@
       "value": 108117600,
       "delta": 0.0302,
       "is_new": false,
-      "avg_cost": 7266.81,
-      "unrealized": -2337985,
-      "unrealized_pct": -2.12
+      "avg_cost": 7265.22,
+      "unrealized": -2313785,
+      "unrealized_pct": -2.1
     },
     {
       "ticker": "4543",
@@ -39427,9 +39557,9 @@
       "value": 37845600,
       "delta": -0.001,
       "is_new": false,
-      "avg_cost": 5309.41,
-      "unrealized": -3567799,
-      "unrealized_pct": -8.62
+      "avg_cost": 5308.95,
+      "unrealized": -3564199,
+      "unrealized_pct": -8.61
     },
     {
       "ticker": "3774",
@@ -39824,7 +39954,7 @@
       "value": 97792500,
       "shares": 3900.0,
       "base_shares": 1100.0,
-      "base_date": "2026-12-15"
+      "base_date": "2026-12-16"
     },
     {
       "ticker": "6480",
@@ -39833,10 +39963,10 @@
       "value": 22411400,
       "shares": 12200.0,
       "base_shares": 4500.0,
-      "base_date": "2026-12-15"
+      "base_date": "2026-12-16"
     }
   ],
-  "strong_buys_base_date": "2026-12-15",
+  "strong_buys_base_date": "2026-12-16",
   "buyup_pnl": [
     {
       "ticker": "6480",
@@ -39929,16 +40059,11 @@
     {
       "ticker": "4543",
       "name": "テルモ",
-      "total_added_shares": 15000.0,
+      "total_added_shares": 10700.0,
       "latest_shares": 37800.0,
       "latest_price": 2749.0,
-      "avg_entry_price": 2525.67,
+      "avg_entry_price": 2526.95,
       "entries": [
-        {
-          "date": "2026-12-03",
-          "added_shares": 4300.0,
-          "entry_price": 2522.5
-        },
         {
           "date": "2026-12-04",
           "added_shares": 1900.0,
@@ -39955,7 +40080,7 @@
           "entry_price": 2498.0
         }
       ],
-      "pnl_pct": 0.088423,
+      "pnl_pct": 0.087873,
       "latest_ratio": 2.7792
     },
     {
@@ -40140,29 +40265,12 @@
       "latest_ratio": 2.0431
     },
     {
-      "ticker": "6301",
-      "name": "小松製作所",
-      "total_added_shares": 700.0,
-      "latest_shares": 1800.0,
-      "latest_price": 6199.0,
-      "avg_entry_price": 6049.0,
-      "entries": [
-        {
-          "date": "2026-12-10",
-          "added_shares": 700.0,
-          "entry_price": 6049.0
-        }
-      ],
-      "pnl_pct": 0.024797,
-      "latest_ratio": 0.2984
-    },
-    {
       "ticker": "4568",
       "name": "第一三共",
       "total_added_shares": 18100.0,
       "latest_shares": 40800.0,
       "latest_price": 3015.0,
-      "avg_entry_price": 2953.07,
+      "avg_entry_price": 2939.56,
       "entries": [
         {
           "date": "2026-12-04",
@@ -40185,9 +40293,9 @@
           "entry_price": 2931.5
         },
         {
-          "date": "2026-12-25",
+          "date": "2026-12-24",
           "added_shares": 4700.0,
-          "entry_price": 3062.0
+          "entry_price": 3010.0
         },
         {
           "date": "2026-12-28",
@@ -40195,8 +40303,25 @@
           "entry_price": 3025.0
         }
       ],
-      "pnl_pct": 0.020973,
+      "pnl_pct": 0.025662,
       "latest_ratio": 3.2901
+    },
+    {
+      "ticker": "6301",
+      "name": "小松製作所",
+      "total_added_shares": 700.0,
+      "latest_shares": 1800.0,
+      "latest_price": 6199.0,
+      "avg_entry_price": 6049.0,
+      "entries": [
+        {
+          "date": "2026-12-10",
+          "added_shares": 700.0,
+          "entry_price": 6049.0
+        }
+      ],
+      "pnl_pct": 0.024797,
+      "latest_ratio": 0.2984
     },
     {
       "ticker": "5101",
@@ -40368,28 +40493,6 @@
       "latest_ratio": 3.5499
     },
     {
-      "ticker": "6367",
-      "name": "ダイキン工業",
-      "total_added_shares": 400.0,
-      "latest_shares": 1900.0,
-      "latest_price": 23445.0,
-      "avg_entry_price": 23412.5,
-      "entries": [
-        {
-          "date": "2026-12-25",
-          "added_shares": 200.0,
-          "entry_price": 23380.0
-        },
-        {
-          "date": "2026-12-30",
-          "added_shares": 200.0,
-          "entry_price": 23445.0
-        }
-      ],
-      "pnl_pct": 0.001388,
-      "latest_ratio": 1.1914
-    },
-    {
       "ticker": "3774",
       "name": "インターネットイニシアティブ",
       "total_added_shares": 400.0,
@@ -40405,6 +40508,28 @@
       ],
       "pnl_pct": 0.000465,
       "latest_ratio": 0.9559
+    },
+    {
+      "ticker": "6367",
+      "name": "ダイキン工業",
+      "total_added_shares": 400.0,
+      "latest_shares": 1900.0,
+      "latest_price": 23445.0,
+      "avg_entry_price": 23442.5,
+      "entries": [
+        {
+          "date": "2026-12-24",
+          "added_shares": 200.0,
+          "entry_price": 23440.0
+        },
+        {
+          "date": "2026-12-30",
+          "added_shares": 200.0,
+          "entry_price": 23445.0
+        }
+      ],
+      "pnl_pct": 0.000107,
+      "latest_ratio": 1.1914
     },
     {
       "ticker": "6758",
@@ -40429,6 +40554,28 @@
       "latest_ratio": 3.795
     },
     {
+      "ticker": "3563",
+      "name": "ＦＯＯＤ　＆　ＬＩＦＥ　ＣＯＭＰＡＮＩＥＳ",
+      "total_added_shares": 2300.0,
+      "latest_shares": 7800.0,
+      "latest_price": 4852.0,
+      "avg_entry_price": 4873.3,
+      "entries": [
+        {
+          "date": "2026-12-23",
+          "added_shares": 1400.0,
+          "entry_price": 4923.0
+        },
+        {
+          "date": "2026-12-24",
+          "added_shares": 900.0,
+          "entry_price": 4796.0
+        }
+      ],
+      "pnl_pct": -0.004372,
+      "latest_ratio": 1.0122
+    },
+    {
       "ticker": "4661",
       "name": "オリエンタルランド",
       "total_added_shares": 3500.0,
@@ -40444,28 +40591,6 @@
       ],
       "pnl_pct": -0.004565,
       "latest_ratio": 0.5039
-    },
-    {
-      "ticker": "3563",
-      "name": "ＦＯＯＤ　＆　ＬＩＦＥ　ＣＯＭＰＡＮＩＥＳ",
-      "total_added_shares": 2300.0,
-      "latest_shares": 7800.0,
-      "latest_price": 4852.0,
-      "avg_entry_price": 4874.87,
-      "entries": [
-        {
-          "date": "2026-12-23",
-          "added_shares": 1400.0,
-          "entry_price": 4923.0
-        },
-        {
-          "date": "2026-12-25",
-          "added_shares": 900.0,
-          "entry_price": 4800.0
-        }
-      ],
-      "pnl_pct": -0.004691,
-      "latest_ratio": 1.0122
     },
     {
       "ticker": "285A",
@@ -40529,12 +40654,12 @@
       "total_added_shares": 1700.0,
       "latest_shares": 15200.0,
       "latest_price": 7113.0,
-      "avg_entry_price": 7216.53,
+      "avg_entry_price": 7202.29,
       "entries": [
         {
-          "date": "2026-12-25",
+          "date": "2026-12-24",
           "added_shares": 1100.0,
-          "entry_price": 7273.0
+          "entry_price": 7251.0
         },
         {
           "date": "2026-12-30",
@@ -40542,7 +40667,7 @@
           "entry_price": 7113.0
         }
       ],
-      "pnl_pct": -0.014346,
+      "pnl_pct": -0.012398,
       "latest_ratio": 2.8917
     },
     {
@@ -40590,6 +40715,48 @@
       "latest_ratio": 2.2104
     },
     {
+      "ticker": "7936",
+      "name": "アシックス",
+      "total_added_shares": 15200.0,
+      "latest_shares": 33100.0,
+      "latest_price": 3918.0,
+      "avg_entry_price": 4010.39,
+      "entries": [
+        {
+          "date": "2026-12-10",
+          "added_shares": 3600.0,
+          "entry_price": 4158.0
+        },
+        {
+          "date": "2026-12-16",
+          "added_shares": 6100.0,
+          "entry_price": 4015.0
+        },
+        {
+          "date": "2026-12-17",
+          "added_shares": 1900.0,
+          "entry_price": 3909.0
+        },
+        {
+          "date": "2026-12-22",
+          "added_shares": 1200.0,
+          "entry_price": 3932.0
+        },
+        {
+          "date": "2026-12-23",
+          "added_shares": 900.0,
+          "entry_price": 3903.0
+        },
+        {
+          "date": "2026-12-24",
+          "added_shares": 1500.0,
+          "entry_price": 3893.0
+        }
+      ],
+      "pnl_pct": -0.023039,
+      "latest_ratio": 3.4686
+    },
+    {
       "ticker": "7550",
       "name": "ゼンショーホールディングス",
       "total_added_shares": 1700.0,
@@ -40625,60 +40792,18 @@
       ],
       "pnl_pct": -0.023239,
       "latest_ratio": 1.6171
-    },
-    {
-      "ticker": "7936",
-      "name": "アシックス",
-      "total_added_shares": 15200.0,
-      "latest_shares": 33100.0,
-      "latest_price": 3918.0,
-      "avg_entry_price": 4018.59,
-      "entries": [
-        {
-          "date": "2026-12-10",
-          "added_shares": 3600.0,
-          "entry_price": 4158.0
-        },
-        {
-          "date": "2026-12-16",
-          "added_shares": 6100.0,
-          "entry_price": 4015.0
-        },
-        {
-          "date": "2026-12-17",
-          "added_shares": 1900.0,
-          "entry_price": 3909.0
-        },
-        {
-          "date": "2026-12-22",
-          "added_shares": 1200.0,
-          "entry_price": 3932.0
-        },
-        {
-          "date": "2026-12-23",
-          "added_shares": 900.0,
-          "entry_price": 3903.0
-        },
-        {
-          "date": "2026-12-25",
-          "added_shares": 1500.0,
-          "entry_price": 3976.0
-        }
-      ],
-      "pnl_pct": -0.02503,
-      "latest_ratio": 3.4686
     }
   ],
   "trading_analysis": [
     {
       "ticker": "3563",
       "name": "ＦＯＯＤ　＆　ＬＩＦＥ　ＣＯＭＰＡＮＩＥＳ",
-      "base_date": "2026-12-02",
-      "base_price": 6063.0,
+      "base_date": "2026-12-03",
+      "base_price": 6188.0,
       "latest_price": 4852.0,
-      "benchmark_pnl_pct": -0.199736,
-      "actual_pnl_pct": -0.00454,
-      "evaluation_pct": 0.195197,
+      "benchmark_pnl_pct": -0.215902,
+      "actual_pnl_pct": -0.00421,
+      "evaluation_pct": 0.211692,
       "buy_entries": [
         {
           "date": "2026-12-23",
@@ -40686,48 +40811,23 @@
           "entry_price": 4923.0
         },
         {
-          "date": "2026-12-25",
+          "date": "2026-12-24",
           "added_shares": 900.0,
-          "entry_price": 4800.0
+          "entry_price": 4796.0
         }
       ],
       "sell_entries": [],
       "latest_ratio": 1.0122
     },
     {
-      "ticker": "8766",
-      "name": "東京海上ホールディングス",
-      "base_date": "2026-12-02",
-      "base_price": 613.4,
-      "latest_price": 588.4,
-      "benchmark_pnl_pct": -0.040756,
-      "actual_pnl_pct": 0.064996,
-      "evaluation_pct": 0.105753,
-      "buy_entries": [
-        {
-          "date": "2026-12-16",
-          "added_shares": 14300.0,
-          "entry_price": 543.6
-        }
-      ],
-      "sell_entries": [
-        {
-          "date": "2026-12-25",
-          "sold_shares": 5000.0,
-          "sell_price": 579.6
-        }
-      ],
-      "latest_ratio": 0.6673
-    },
-    {
       "ticker": "7550",
       "name": "ゼンショーホールディングス",
-      "base_date": "2026-12-02",
-      "base_price": 13440.0,
+      "base_date": "2026-12-03",
+      "base_price": 13485.0,
       "latest_price": 11855.0,
-      "benchmark_pnl_pct": -0.117932,
+      "benchmark_pnl_pct": -0.120875,
       "actual_pnl_pct": -0.022424,
-      "evaluation_pct": 0.095507,
+      "evaluation_pct": 0.098451,
       "buy_entries": [
         {
           "date": "2026-12-04",
@@ -40761,12 +40861,12 @@
     {
       "ticker": "8306",
       "name": "三菱ＵＦＪフィナンシャル・グループ",
-      "base_date": "2026-12-02",
-      "base_price": 3274.0,
+      "base_date": "2026-12-03",
+      "base_price": 3295.0,
       "latest_price": 3100.0,
-      "benchmark_pnl_pct": -0.053146,
-      "actual_pnl_pct": 0.035853,
-      "evaluation_pct": 0.088999,
+      "benchmark_pnl_pct": -0.059181,
+      "actual_pnl_pct": 0.038283,
+      "evaluation_pct": 0.097464,
       "buy_entries": [
         {
           "date": "2026-12-16",
@@ -40786,41 +40886,110 @@
           "sell_price": 3046.0
         },
         {
-          "date": "2026-12-25",
+          "date": "2026-12-24",
           "sold_shares": 3800.0,
-          "sell_price": 3061.0
+          "sell_price": 3030.0
         }
       ],
       "latest_ratio": 0.4146
     },
     {
-      "ticker": "8111",
-      "name": "ゴールドウイン",
-      "base_date": "2026-12-02",
-      "base_price": 2204.5,
-      "latest_price": 2035.0,
-      "benchmark_pnl_pct": -0.076888,
-      "actual_pnl_pct": -0.014766,
-      "evaluation_pct": 0.062122,
-      "buy_entries": [
+      "ticker": "8035",
+      "name": "東京エレクトロン",
+      "base_date": "2026-12-03",
+      "base_price": 8777.0,
+      "latest_price": 8220.0,
+      "benchmark_pnl_pct": -0.063461,
+      "actual_pnl_pct": 0.021267,
+      "evaluation_pct": 0.084729,
+      "buy_entries": [],
+      "sell_entries": [
         {
-          "date": "2026-12-17",
-          "added_shares": 2200.0,
-          "entry_price": 2065.5
+          "date": "2026-12-14",
+          "sold_shares": 1800.0,
+          "sell_price": 7692.0
+        },
+        {
+          "date": "2026-12-22",
+          "sold_shares": 1100.0,
+          "sell_price": 8545.0
+        },
+        {
+          "date": "2026-12-23",
+          "sold_shares": 700.0,
+          "sell_price": 8270.0
+        },
+        {
+          "date": "2026-12-24",
+          "sold_shares": 600.0,
+          "sell_price": 8061.0
         }
       ],
-      "sell_entries": [],
-      "latest_ratio": 0.479
+      "latest_ratio": 0.022
+    },
+    {
+      "ticker": "6098",
+      "name": "リクルートホールディングス",
+      "base_date": "2026-12-03",
+      "base_price": 17860.0,
+      "latest_price": 16360.0,
+      "benchmark_pnl_pct": -0.083987,
+      "actual_pnl_pct": -0.00196,
+      "evaluation_pct": 0.082027,
+      "buy_entries": [],
+      "sell_entries": [
+        {
+          "date": "2026-12-07",
+          "sold_shares": 800.0,
+          "sell_price": 16980.0
+        },
+        {
+          "date": "2026-12-14",
+          "sold_shares": 1400.0,
+          "sell_price": 16080.0
+        },
+        {
+          "date": "2026-12-24",
+          "sold_shares": 1200.0,
+          "sell_price": 16385.0
+        }
+      ],
+      "latest_ratio": 1.1377
+    },
+    {
+      "ticker": "8766",
+      "name": "東京海上ホールディングス",
+      "base_date": "2026-12-03",
+      "base_price": 597.8,
+      "latest_price": 588.4,
+      "benchmark_pnl_pct": -0.015724,
+      "actual_pnl_pct": 0.065087,
+      "evaluation_pct": 0.080811,
+      "buy_entries": [
+        {
+          "date": "2026-12-16",
+          "added_shares": 14300.0,
+          "entry_price": 543.6
+        }
+      ],
+      "sell_entries": [
+        {
+          "date": "2026-12-24",
+          "sold_shares": 5000.0,
+          "sell_price": 579.4
+        }
+      ],
+      "latest_ratio": 0.6673
     },
     {
       "ticker": "4661",
       "name": "オリエンタルランド",
-      "base_date": "2026-12-02",
-      "base_price": 3719.0,
+      "base_date": "2026-12-03",
+      "base_price": 3781.0,
       "latest_price": 3489.0,
-      "benchmark_pnl_pct": -0.061845,
+      "benchmark_pnl_pct": -0.077228,
       "actual_pnl_pct": -0.004565,
-      "evaluation_pct": 0.05728,
+      "evaluation_pct": 0.072663,
       "buy_entries": [
         {
           "date": "2026-12-28",
@@ -40832,33 +41001,14 @@
       "latest_ratio": 0.5039
     },
     {
-      "ticker": "6088",
-      "name": "シグマクシス・ホールディングス",
-      "base_date": "2026-12-02",
-      "base_price": 669.0,
-      "latest_price": 679.0,
-      "benchmark_pnl_pct": 0.014948,
-      "actual_pnl_pct": 0.065934,
-      "evaluation_pct": 0.050986,
-      "buy_entries": [
-        {
-          "date": "2026-12-04",
-          "added_shares": 3100.0,
-          "entry_price": 637.0
-        }
-      ],
-      "sell_entries": [],
-      "latest_ratio": 0.4359
-    },
-    {
       "ticker": "7936",
       "name": "アシックス",
-      "base_date": "2026-12-02",
-      "base_price": 4237.0,
+      "base_date": "2026-12-03",
+      "base_price": 4305.0,
       "latest_price": 3918.0,
-      "benchmark_pnl_pct": -0.075289,
-      "actual_pnl_pct": -0.024571,
-      "evaluation_pct": 0.050718,
+      "benchmark_pnl_pct": -0.089895,
+      "actual_pnl_pct": -0.022498,
+      "evaluation_pct": 0.067397,
       "buy_entries": [
         {
           "date": "2026-12-10",
@@ -40886,62 +41036,42 @@
           "entry_price": 3903.0
         },
         {
-          "date": "2026-12-25",
+          "date": "2026-12-24",
           "added_shares": 1500.0,
-          "entry_price": 3976.0
+          "entry_price": 3893.0
         }
       ],
       "sell_entries": [],
       "latest_ratio": 3.4686
     },
     {
-      "ticker": "8035",
-      "name": "東京エレクトロン",
-      "base_date": "2026-12-02",
-      "base_price": 8605.0,
-      "latest_price": 8220.0,
-      "benchmark_pnl_pct": -0.044741,
-      "actual_pnl_pct": 0.000995,
-      "evaluation_pct": 0.045737,
-      "buy_entries": [],
-      "sell_entries": [
+      "ticker": "8111",
+      "name": "ゴールドウイン",
+      "base_date": "2026-12-03",
+      "base_price": 2199.5,
+      "latest_price": 2035.0,
+      "benchmark_pnl_pct": -0.07479,
+      "actual_pnl_pct": -0.014766,
+      "evaluation_pct": 0.060023,
+      "buy_entries": [
         {
-          "date": "2026-12-03",
-          "sold_shares": 1200.0,
-          "sell_price": 8777.0
-        },
-        {
-          "date": "2026-12-14",
-          "sold_shares": 1800.0,
-          "sell_price": 7692.0
-        },
-        {
-          "date": "2026-12-22",
-          "sold_shares": 1100.0,
-          "sell_price": 8545.0
-        },
-        {
-          "date": "2026-12-23",
-          "sold_shares": 700.0,
-          "sell_price": 8270.0
-        },
-        {
-          "date": "2026-12-25",
-          "sold_shares": 600.0,
-          "sell_price": 8165.0
+          "date": "2026-12-17",
+          "added_shares": 2200.0,
+          "entry_price": 2065.5
         }
       ],
-      "latest_ratio": 0.022
+      "sell_entries": [],
+      "latest_ratio": 0.479
     },
     {
       "ticker": "2726",
       "name": "パルグループホールディングス",
-      "base_date": "2026-12-02",
-      "base_price": 1405.0,
+      "base_date": "2026-12-03",
+      "base_price": 1426.0,
       "latest_price": 1366.0,
-      "benchmark_pnl_pct": -0.027758,
+      "benchmark_pnl_pct": -0.042076,
       "actual_pnl_pct": 0.008863,
-      "evaluation_pct": 0.036621,
+      "evaluation_pct": 0.050938,
       "buy_entries": [
         {
           "date": "2026-12-14",
@@ -40955,12 +41085,12 @@
     {
       "ticker": "3064",
       "name": "ＭｏｎｏｔａＲＯ",
-      "base_date": "2026-12-02",
-      "base_price": 2433.5,
+      "base_date": "2026-12-03",
+      "base_price": 2463.0,
       "latest_price": 2307.5,
-      "benchmark_pnl_pct": -0.051777,
+      "benchmark_pnl_pct": -0.063134,
       "actual_pnl_pct": -0.01683,
-      "evaluation_pct": 0.034947,
+      "evaluation_pct": 0.046304,
       "buy_entries": [],
       "sell_entries": [
         {
@@ -40972,38 +41102,38 @@
       "latest_ratio": 6.5296
     },
     {
-      "ticker": "1812",
-      "name": "鹿島建設",
-      "base_date": "2026-12-02",
-      "base_price": 4864.0,
-      "latest_price": 5080.0,
-      "benchmark_pnl_pct": 0.044408,
-      "actual_pnl_pct": 0.071815,
-      "evaluation_pct": 0.027408,
-      "buy_entries": [
+      "ticker": "6981",
+      "name": "村田製作所",
+      "base_date": "2026-12-03",
+      "base_price": 5665.0,
+      "latest_price": 5324.0,
+      "benchmark_pnl_pct": -0.060194,
+      "actual_pnl_pct": -0.026752,
+      "evaluation_pct": 0.033443,
+      "buy_entries": [],
+      "sell_entries": [
         {
-          "date": "2026-12-16",
-          "added_shares": 4200.0,
-          "entry_price": 4749.0
+          "date": "2026-12-22",
+          "sold_shares": 1100.0,
+          "sell_price": 5608.0
         },
         {
-          "date": "2026-12-17",
-          "added_shares": 600.0,
-          "entry_price": 4675.0
+          "date": "2026-12-24",
+          "sold_shares": 900.0,
+          "sell_price": 5311.0
         }
       ],
-      "sell_entries": [],
-      "latest_ratio": 3.2337
+      "latest_ratio": 0.2563
     },
     {
       "ticker": "7730",
       "name": "マニー",
-      "base_date": "2026-12-02",
-      "base_price": 1597.0,
+      "base_date": "2026-12-03",
+      "base_price": 1603.0,
       "latest_price": 1571.0,
-      "benchmark_pnl_pct": -0.016281,
+      "benchmark_pnl_pct": -0.019963,
       "actual_pnl_pct": 0.01073,
-      "evaluation_pct": 0.02701,
+      "evaluation_pct": 0.030692,
       "buy_entries": [
         {
           "date": "2026-12-14",
@@ -41020,140 +41150,19 @@
       "latest_ratio": 1.4244
     },
     {
-      "ticker": "6098",
-      "name": "リクルートホールディングス",
-      "base_date": "2026-12-02",
-      "base_price": 17235.0,
-      "latest_price": 16360.0,
-      "benchmark_pnl_pct": -0.050769,
-      "actual_pnl_pct": -0.025644,
-      "evaluation_pct": 0.025125,
-      "buy_entries": [],
-      "sell_entries": [
-        {
-          "date": "2026-12-03",
-          "sold_shares": 1500.0,
-          "sell_price": 17860.0
-        },
-        {
-          "date": "2026-12-07",
-          "sold_shares": 800.0,
-          "sell_price": 16980.0
-        },
-        {
-          "date": "2026-12-14",
-          "sold_shares": 1400.0,
-          "sell_price": 16080.0
-        },
-        {
-          "date": "2026-12-25",
-          "sold_shares": 1200.0,
-          "sell_price": 16290.0
-        }
-      ],
-      "latest_ratio": 1.1377
-    },
-    {
-      "ticker": "8015",
-      "name": "豊田通商",
-      "base_date": "2026-12-02",
-      "base_price": 6393.0,
-      "latest_price": 6327.0,
-      "benchmark_pnl_pct": -0.010324,
-      "actual_pnl_pct": 0.011127,
-      "evaluation_pct": 0.02145,
-      "buy_entries": [],
-      "sell_entries": [
-        {
-          "date": "2026-12-03",
-          "sold_shares": 700.0,
-          "sell_price": 6316.0
-        },
-        {
-          "date": "2026-12-07",
-          "sold_shares": 600.0,
-          "sell_price": 6300.0
-        },
-        {
-          "date": "2026-12-22",
-          "sold_shares": 1100.0,
-          "sell_price": 6204.0
-        },
-        {
-          "date": "2026-12-25",
-          "sold_shares": 600.0,
-          "sell_price": 6246.0
-        }
-      ],
-      "latest_ratio": 0.22
-    },
-    {
-      "ticker": "8001",
-      "name": "伊藤忠商事",
-      "base_date": "2026-12-02",
-      "base_price": 2359.0,
-      "latest_price": 2370.5,
-      "benchmark_pnl_pct": 0.004875,
-      "actual_pnl_pct": 0.025419,
-      "evaluation_pct": 0.020544,
-      "buy_entries": [],
-      "sell_entries": [
-        {
-          "date": "2026-12-07",
-          "sold_shares": 5100.0,
-          "sell_price": 2356.0
-        },
-        {
-          "date": "2026-12-18",
-          "sold_shares": 4300.0,
-          "sell_price": 2214.0
-        },
-        {
-          "date": "2026-12-22",
-          "sold_shares": 3600.0,
-          "sell_price": 2342.5
-        },
-        {
-          "date": "2026-12-25",
-          "sold_shares": 4900.0,
-          "sell_price": 2334.0
-        }
-      ],
-      "latest_ratio": 0.2092
-    },
-    {
-      "ticker": "6134",
-      "name": "ＦＵＪＩ",
-      "base_date": "2026-12-02",
-      "base_price": 5121.0,
-      "latest_price": 5490.0,
-      "benchmark_pnl_pct": 0.072056,
-      "actual_pnl_pct": 0.088638,
-      "evaluation_pct": 0.016581,
-      "buy_entries": [
-        {
-          "date": "2026-12-10",
-          "added_shares": 1700.0,
-          "entry_price": 5043.0
-        }
-      ],
-      "sell_entries": [],
-      "latest_ratio": 0.3671
-    },
-    {
       "ticker": "6367",
       "name": "ダイキン工業",
-      "base_date": "2026-12-02",
-      "base_price": 23780.0,
+      "base_date": "2026-12-03",
+      "base_price": 24095.0,
       "latest_price": 23445.0,
-      "benchmark_pnl_pct": -0.014087,
-      "actual_pnl_pct": 0.00139,
-      "evaluation_pct": 0.015478,
+      "benchmark_pnl_pct": -0.026977,
+      "actual_pnl_pct": 0.000107,
+      "evaluation_pct": 0.027083,
       "buy_entries": [
         {
-          "date": "2026-12-25",
+          "date": "2026-12-24",
           "added_shares": 200.0,
-          "entry_price": 23380.0
+          "entry_price": 23440.0
         },
         {
           "date": "2026-12-30",
@@ -41165,14 +41174,146 @@
       "latest_ratio": 1.1914
     },
     {
+      "ticker": "6861",
+      "name": "キーエンス",
+      "base_date": "2026-12-03",
+      "base_price": 15530.0,
+      "latest_price": 15615.0,
+      "benchmark_pnl_pct": 0.005473,
+      "actual_pnl_pct": 0.031995,
+      "evaluation_pct": 0.026521,
+      "buy_entries": [
+        {
+          "date": "2026-12-28",
+          "added_shares": 100.0,
+          "entry_price": 15480.0
+        },
+        {
+          "date": "2026-12-30",
+          "added_shares": 400.0,
+          "entry_price": 15615.0
+        }
+      ],
+      "sell_entries": [
+        {
+          "date": "2026-12-14",
+          "sold_shares": 500.0,
+          "sell_price": 14700.0
+        }
+      ],
+      "latest_ratio": 3.5499
+    },
+    {
+      "ticker": "1812",
+      "name": "鹿島建設",
+      "base_date": "2026-12-03",
+      "base_price": 4845.0,
+      "latest_price": 5080.0,
+      "benchmark_pnl_pct": 0.048504,
+      "actual_pnl_pct": 0.071815,
+      "evaluation_pct": 0.023312,
+      "buy_entries": [
+        {
+          "date": "2026-12-16",
+          "added_shares": 4200.0,
+          "entry_price": 4749.0
+        },
+        {
+          "date": "2026-12-17",
+          "added_shares": 600.0,
+          "entry_price": 4675.0
+        }
+      ],
+      "sell_entries": [],
+      "latest_ratio": 3.2337
+    },
+    {
+      "ticker": "285A",
+      "name": "キオクシアホールディングス",
+      "base_date": "2026-12-03",
+      "base_price": 9644.0,
+      "latest_price": 8724.0,
+      "benchmark_pnl_pct": -0.095396,
+      "actual_pnl_pct": -0.072089,
+      "evaluation_pct": 0.023307,
+      "buy_entries": [
+        {
+          "date": "2026-12-28",
+          "added_shares": 800.0,
+          "entry_price": 8847.0
+        },
+        {
+          "date": "2026-12-30",
+          "added_shares": 1200.0,
+          "entry_price": 8724.0
+        }
+      ],
+      "sell_entries": [
+        {
+          "date": "2026-12-04",
+          "sold_shares": 300.0,
+          "sell_price": 10370.0
+        },
+        {
+          "date": "2026-12-07",
+          "sold_shares": 800.0,
+          "sell_price": 9743.0
+        },
+        {
+          "date": "2026-12-08",
+          "sold_shares": 1200.0,
+          "sell_price": 10140.0
+        }
+      ],
+      "latest_ratio": 6.0667
+    },
+    {
+      "ticker": "6134",
+      "name": "ＦＵＪＩ",
+      "base_date": "2026-12-03",
+      "base_price": 5135.0,
+      "latest_price": 5490.0,
+      "benchmark_pnl_pct": 0.069133,
+      "actual_pnl_pct": 0.088638,
+      "evaluation_pct": 0.019504,
+      "buy_entries": [
+        {
+          "date": "2026-12-10",
+          "added_shares": 1700.0,
+          "entry_price": 5043.0
+        }
+      ],
+      "sell_entries": [],
+      "latest_ratio": 0.3671
+    },
+    {
+      "ticker": "6088",
+      "name": "シグマクシス・ホールディングス",
+      "base_date": "2026-12-03",
+      "base_price": 648.0,
+      "latest_price": 679.0,
+      "benchmark_pnl_pct": 0.04784,
+      "actual_pnl_pct": 0.065934,
+      "evaluation_pct": 0.018095,
+      "buy_entries": [
+        {
+          "date": "2026-12-04",
+          "added_shares": 3100.0,
+          "entry_price": 637.0
+        }
+      ],
+      "sell_entries": [],
+      "latest_ratio": 0.4359
+    },
+    {
       "ticker": "1605",
       "name": "ＩＮＰＥＸ",
-      "base_date": "2026-12-02",
-      "base_price": 3481.0,
+      "base_date": "2026-12-03",
+      "base_price": 3490.0,
       "latest_price": 3387.0,
-      "benchmark_pnl_pct": -0.027004,
-      "actual_pnl_pct": -0.012701,
-      "evaluation_pct": 0.014302,
+      "benchmark_pnl_pct": -0.029513,
+      "actual_pnl_pct": -0.012785,
+      "evaluation_pct": 0.016728,
       "buy_entries": [
         {
           "date": "2026-12-07",
@@ -41192,22 +41333,168 @@
       ],
       "sell_entries": [
         {
-          "date": "2026-12-25",
+          "date": "2026-12-24",
           "sold_shares": 1100.0,
-          "sell_price": 3380.0
+          "sell_price": 3382.0
         }
       ],
       "latest_ratio": 2.2104
     },
     {
+      "ticker": "8001",
+      "name": "伊藤忠商事",
+      "base_date": "2026-12-03",
+      "base_price": 2349.5,
+      "latest_price": 2370.5,
+      "benchmark_pnl_pct": 0.008938,
+      "actual_pnl_pct": 0.025538,
+      "evaluation_pct": 0.0166,
+      "buy_entries": [],
+      "sell_entries": [
+        {
+          "date": "2026-12-07",
+          "sold_shares": 5100.0,
+          "sell_price": 2356.0
+        },
+        {
+          "date": "2026-12-18",
+          "sold_shares": 4300.0,
+          "sell_price": 2214.0
+        },
+        {
+          "date": "2026-12-22",
+          "sold_shares": 3600.0,
+          "sell_price": 2342.5
+        },
+        {
+          "date": "2026-12-24",
+          "sold_shares": 4900.0,
+          "sell_price": 2333.0
+        }
+      ],
+      "latest_ratio": 0.2092
+    },
+    {
+      "ticker": "8015",
+      "name": "豊田通商",
+      "base_date": "2026-12-03",
+      "base_price": 6316.0,
+      "latest_price": 6327.0,
+      "benchmark_pnl_pct": 0.001742,
+      "actual_pnl_pct": 0.015987,
+      "evaluation_pct": 0.014245,
+      "buy_entries": [],
+      "sell_entries": [
+        {
+          "date": "2026-12-07",
+          "sold_shares": 600.0,
+          "sell_price": 6300.0
+        },
+        {
+          "date": "2026-12-22",
+          "sold_shares": 1100.0,
+          "sell_price": 6204.0
+        },
+        {
+          "date": "2026-12-24",
+          "sold_shares": 600.0,
+          "sell_price": 6199.0
+        }
+      ],
+      "latest_ratio": 0.22
+    },
+    {
+      "ticker": "4519",
+      "name": "中外製薬",
+      "base_date": "2026-12-03",
+      "base_price": 7304.0,
+      "latest_price": 7113.0,
+      "benchmark_pnl_pct": -0.02615,
+      "actual_pnl_pct": -0.012315,
+      "evaluation_pct": 0.013835,
+      "buy_entries": [
+        {
+          "date": "2026-12-24",
+          "added_shares": 1100.0,
+          "entry_price": 7251.0
+        },
+        {
+          "date": "2026-12-30",
+          "added_shares": 600.0,
+          "entry_price": 7113.0
+        }
+      ],
+      "sell_entries": [],
+      "latest_ratio": 2.8917
+    },
+    {
+      "ticker": "7741",
+      "name": "ＨＯＹＡ",
+      "base_date": "2026-12-03",
+      "base_price": 25070.0,
+      "latest_price": 25075.0,
+      "benchmark_pnl_pct": 0.000199,
+      "actual_pnl_pct": 0.011284,
+      "evaluation_pct": 0.011085,
+      "buy_entries": [
+        {
+          "date": "2026-12-25",
+          "added_shares": 2200.0,
+          "entry_price": 24740.0
+        },
+        {
+          "date": "2026-12-28",
+          "added_shares": 300.0,
+          "entry_price": 24925.0
+        },
+        {
+          "date": "2026-12-30",
+          "added_shares": 300.0,
+          "entry_price": 25075.0
+        }
+      ],
+      "sell_entries": [],
+      "latest_ratio": 2.6156
+    },
+    {
+      "ticker": "4919",
+      "name": "ミルボン",
+      "base_date": "2026-12-03",
+      "base_price": 3820.0,
+      "latest_price": 3725.0,
+      "benchmark_pnl_pct": -0.024869,
+      "actual_pnl_pct": -0.01453,
+      "evaluation_pct": 0.010339,
+      "buy_entries": [
+        {
+          "date": "2026-12-14",
+          "added_shares": 900.0,
+          "entry_price": 3755.0
+        }
+      ],
+      "sell_entries": [
+        {
+          "date": "2026-12-17",
+          "sold_shares": 1400.0,
+          "sell_price": 3840.0
+        },
+        {
+          "date": "2026-12-24",
+          "sold_shares": 2400.0,
+          "sell_price": 3755.0
+        }
+      ],
+      "latest_ratio": 1.4147
+    },
+    {
       "ticker": "6758",
       "name": "ソニーグループ",
-      "base_date": "2026-12-02",
-      "base_price": 4329.0,
+      "base_date": "2026-12-03",
+      "base_price": 4309.0,
       "latest_price": 4261.0,
-      "benchmark_pnl_pct": -0.015708,
+      "benchmark_pnl_pct": -0.011139,
       "actual_pnl_pct": -0.002093,
-      "evaluation_pct": 0.013615,
+      "evaluation_pct": 0.009047,
       "buy_entries": [
         {
           "date": "2026-12-04",
@@ -41230,73 +41517,33 @@
       "latest_ratio": 3.795
     },
     {
-      "ticker": "6981",
-      "name": "村田製作所",
-      "base_date": "2026-12-02",
-      "base_price": 5543.0,
-      "latest_price": 5324.0,
-      "benchmark_pnl_pct": -0.039509,
-      "actual_pnl_pct": -0.029117,
-      "evaluation_pct": 0.010392,
-      "buy_entries": [],
-      "sell_entries": [
-        {
-          "date": "2026-12-22",
-          "sold_shares": 1100.0,
-          "sell_price": 5608.0
-        },
-        {
-          "date": "2026-12-25",
-          "sold_shares": 900.0,
-          "sell_price": 5339.0
-        }
-      ],
-      "latest_ratio": 0.2563
-    },
-    {
-      "ticker": "8053",
-      "name": "住友商事",
-      "base_date": "2026-12-02",
-      "base_price": 1654.5,
-      "latest_price": 1696.0,
-      "benchmark_pnl_pct": 0.025083,
-      "actual_pnl_pct": 0.034189,
-      "evaluation_pct": 0.009105,
+      "ticker": "6301",
+      "name": "小松製作所",
+      "base_date": "2026-12-03",
+      "base_price": 6081.0,
+      "latest_price": 6199.0,
+      "benchmark_pnl_pct": 0.019405,
+      "actual_pnl_pct": 0.024797,
+      "evaluation_pct": 0.005393,
       "buy_entries": [
         {
           "date": "2026-12-10",
-          "added_shares": 5300.0,
-          "entry_price": 1606.5
+          "added_shares": 700.0,
+          "entry_price": 6049.0
         }
       ],
-      "sell_entries": [
-        {
-          "date": "2026-12-22",
-          "sold_shares": 4900.0,
-          "sell_price": 1651.0
-        },
-        {
-          "date": "2026-12-23",
-          "sold_shares": 1400.0,
-          "sell_price": 1671.5
-        },
-        {
-          "date": "2026-12-25",
-          "sold_shares": 3200.0,
-          "sell_price": 1666.5
-        }
-      ],
-      "latest_ratio": 1.1476
+      "sell_entries": [],
+      "latest_ratio": 0.2984
     },
     {
       "ticker": "5423",
       "name": "東京製鐵",
-      "base_date": "2026-12-02",
-      "base_price": 1687.0,
+      "base_date": "2026-12-03",
+      "base_price": 1680.0,
       "latest_price": 1744.0,
-      "benchmark_pnl_pct": 0.033788,
+      "benchmark_pnl_pct": 0.038095,
       "actual_pnl_pct": 0.042602,
-      "evaluation_pct": 0.008814,
+      "evaluation_pct": 0.004507,
       "buy_entries": [
         {
           "date": "2026-12-04",
@@ -41318,206 +41565,49 @@
       "latest_ratio": 2.0431
     },
     {
-      "ticker": "4519",
-      "name": "中外製薬",
-      "base_date": "2026-12-02",
-      "base_price": 7242.0,
-      "latest_price": 7113.0,
-      "benchmark_pnl_pct": -0.017813,
-      "actual_pnl_pct": -0.014235,
-      "evaluation_pct": 0.003578,
+      "ticker": "8053",
+      "name": "住友商事",
+      "base_date": "2026-12-03",
+      "base_price": 1639.5,
+      "latest_price": 1696.0,
+      "benchmark_pnl_pct": 0.034462,
+      "actual_pnl_pct": 0.037472,
+      "evaluation_pct": 0.00301,
       "buy_entries": [
-        {
-          "date": "2026-12-25",
-          "added_shares": 1100.0,
-          "entry_price": 7273.0
-        },
-        {
-          "date": "2026-12-30",
-          "added_shares": 600.0,
-          "entry_price": 7113.0
-        }
-      ],
-      "sell_entries": [],
-      "latest_ratio": 2.8917
-    },
-    {
-      "ticker": "4543",
-      "name": "テルモ",
-      "base_date": "2026-12-02",
-      "base_price": 2547.5,
-      "latest_price": 2749.0,
-      "benchmark_pnl_pct": 0.079097,
-      "actual_pnl_pct": 0.082216,
-      "evaluation_pct": 0.003119,
-      "buy_entries": [
-        {
-          "date": "2026-12-03",
-          "added_shares": 4300.0,
-          "entry_price": 2522.5
-        },
-        {
-          "date": "2026-12-04",
-          "added_shares": 1900.0,
-          "entry_price": 2517.5
-        },
-        {
-          "date": "2026-12-08",
-          "added_shares": 5400.0,
-          "entry_price": 2548.5
-        },
         {
           "date": "2026-12-10",
-          "added_shares": 3400.0,
-          "entry_price": 2498.0
+          "added_shares": 5300.0,
+          "entry_price": 1606.5
         }
       ],
       "sell_entries": [
-        {
-          "date": "2026-12-25",
-          "sold_shares": 1200.0,
-          "sell_price": 2738.5
-        }
-      ],
-      "latest_ratio": 2.7792
-    },
-    {
-      "ticker": "285A",
-      "name": "キオクシアホールディングス",
-      "base_date": "2026-12-02",
-      "base_price": 9480.0,
-      "latest_price": 8724.0,
-      "benchmark_pnl_pct": -0.079747,
-      "actual_pnl_pct": -0.076837,
-      "evaluation_pct": 0.00291,
-      "buy_entries": [
-        {
-          "date": "2026-12-28",
-          "added_shares": 800.0,
-          "entry_price": 8847.0
-        },
-        {
-          "date": "2026-12-30",
-          "added_shares": 1200.0,
-          "entry_price": 8724.0
-        }
-      ],
-      "sell_entries": [
-        {
-          "date": "2026-12-03",
-          "sold_shares": 1100.0,
-          "sell_price": 9644.0
-        },
-        {
-          "date": "2026-12-04",
-          "sold_shares": 300.0,
-          "sell_price": 10370.0
-        },
-        {
-          "date": "2026-12-07",
-          "sold_shares": 800.0,
-          "sell_price": 9743.0
-        },
-        {
-          "date": "2026-12-08",
-          "sold_shares": 1200.0,
-          "sell_price": 10140.0
-        }
-      ],
-      "latest_ratio": 6.0667
-    },
-    {
-      "ticker": "4919",
-      "name": "ミルボン",
-      "base_date": "2026-12-02",
-      "base_price": 3795.0,
-      "latest_price": 3725.0,
-      "benchmark_pnl_pct": -0.018445,
-      "actual_pnl_pct": -0.018545,
-      "evaluation_pct": -0.0001,
-      "buy_entries": [
-        {
-          "date": "2026-12-14",
-          "added_shares": 900.0,
-          "entry_price": 3755.0
-        }
-      ],
-      "sell_entries": [
-        {
-          "date": "2026-12-17",
-          "sold_shares": 1400.0,
-          "sell_price": 3840.0
-        },
-        {
-          "date": "2026-12-25",
-          "sold_shares": 2400.0,
-          "sell_price": 3785.0
-        }
-      ],
-      "latest_ratio": 1.4147
-    },
-    {
-      "ticker": "7203",
-      "name": "トヨタ自動車",
-      "base_date": "2026-12-02",
-      "base_price": 3443.0,
-      "latest_price": 3554.0,
-      "benchmark_pnl_pct": 0.032239,
-      "actual_pnl_pct": 0.02925,
-      "evaluation_pct": -0.002989,
-      "buy_entries": [],
-      "sell_entries": [
-        {
-          "date": "2026-12-03",
-          "sold_shares": 8000.0,
-          "sell_price": 3409.0
-        },
-        {
-          "date": "2026-12-07",
-          "sold_shares": 1900.0,
-          "sell_price": 3474.0
-        },
         {
           "date": "2026-12-22",
-          "sold_shares": 600.0,
-          "sell_price": 3440.0
+          "sold_shares": 4900.0,
+          "sell_price": 1651.0
         },
         {
           "date": "2026-12-23",
-          "sold_shares": 2800.0,
-          "sell_price": 3573.0
-        }
-      ],
-      "latest_ratio": 4.9714
-    },
-    {
-      "ticker": "6301",
-      "name": "小松製作所",
-      "base_date": "2026-12-02",
-      "base_price": 6021.0,
-      "latest_price": 6199.0,
-      "benchmark_pnl_pct": 0.029563,
-      "actual_pnl_pct": 0.024797,
-      "evaluation_pct": -0.004766,
-      "buy_entries": [
+          "sold_shares": 1400.0,
+          "sell_price": 1671.5
+        },
         {
-          "date": "2026-12-10",
-          "added_shares": 700.0,
-          "entry_price": 6049.0
+          "date": "2026-12-24",
+          "sold_shares": 3200.0,
+          "sell_price": 1642.0
         }
       ],
-      "sell_entries": [],
-      "latest_ratio": 0.2984
+      "latest_ratio": 1.1476
     },
     {
       "ticker": "3891",
       "name": "ニッポン高度紙工業",
-      "base_date": "2026-12-02",
-      "base_price": 5650.0,
+      "base_date": "2026-12-03",
+      "base_price": 5670.0,
       "latest_price": 5800.0,
-      "benchmark_pnl_pct": 0.026549,
+      "benchmark_pnl_pct": 0.022928,
       "actual_pnl_pct": 0.021746,
-      "evaluation_pct": -0.004803,
+      "evaluation_pct": -0.001182,
       "buy_entries": [
         {
           "date": "2026-12-04",
@@ -41550,103 +41640,14 @@
       "latest_ratio": 1.3341
     },
     {
-      "ticker": "6861",
-      "name": "キーエンス",
-      "base_date": "2026-12-02",
-      "base_price": 15165.0,
-      "latest_price": 15615.0,
-      "benchmark_pnl_pct": 0.029674,
-      "actual_pnl_pct": 0.016524,
-      "evaluation_pct": -0.01315,
-      "buy_entries": [
-        {
-          "date": "2026-12-28",
-          "added_shares": 100.0,
-          "entry_price": 15480.0
-        },
-        {
-          "date": "2026-12-30",
-          "added_shares": 400.0,
-          "entry_price": 15615.0
-        }
-      ],
-      "sell_entries": [
-        {
-          "date": "2026-12-03",
-          "sold_shares": 1400.0,
-          "sell_price": 15530.0
-        },
-        {
-          "date": "2026-12-14",
-          "sold_shares": 500.0,
-          "sell_price": 14700.0
-        }
-      ],
-      "latest_ratio": 3.5499
-    },
-    {
-      "ticker": "7741",
-      "name": "ＨＯＹＡ",
-      "base_date": "2026-12-02",
-      "base_price": 24510.0,
-      "latest_price": 25075.0,
-      "benchmark_pnl_pct": 0.023052,
-      "actual_pnl_pct": 0.009328,
-      "evaluation_pct": -0.013724,
-      "buy_entries": [
-        {
-          "date": "2026-12-25",
-          "added_shares": 2200.0,
-          "entry_price": 24740.0
-        },
-        {
-          "date": "2026-12-28",
-          "added_shares": 300.0,
-          "entry_price": 24925.0
-        },
-        {
-          "date": "2026-12-30",
-          "added_shares": 300.0,
-          "entry_price": 25075.0
-        }
-      ],
-      "sell_entries": [
-        {
-          "date": "2026-12-03",
-          "sold_shares": 600.0,
-          "sell_price": 25070.0
-        }
-      ],
-      "latest_ratio": 2.6156
-    },
-    {
-      "ticker": "5101",
-      "name": "横浜ゴム",
-      "base_date": "2026-12-02",
-      "base_price": 7261.0,
-      "latest_price": 7520.0,
-      "benchmark_pnl_pct": 0.03567,
-      "actual_pnl_pct": 0.020491,
-      "evaluation_pct": -0.015179,
-      "buy_entries": [
-        {
-          "date": "2026-12-10",
-          "added_shares": 300.0,
-          "entry_price": 7369.0
-        }
-      ],
-      "sell_entries": [],
-      "latest_ratio": 1.8303
-    },
-    {
       "ticker": "6005",
       "name": "三浦工業",
-      "base_date": "2026-12-02",
-      "base_price": 2854.5,
+      "base_date": "2026-12-03",
+      "base_price": 2890.5,
       "latest_price": 2950.0,
-      "benchmark_pnl_pct": 0.033456,
+      "benchmark_pnl_pct": 0.020585,
       "actual_pnl_pct": 0.017443,
-      "evaluation_pct": -0.016013,
+      "evaluation_pct": -0.003141,
       "buy_entries": [
         {
           "date": "2026-12-08",
@@ -41673,14 +41674,102 @@
       "latest_ratio": 2.0988
     },
     {
+      "ticker": "5334",
+      "name": "日本特殊陶業",
+      "base_date": "2026-12-03",
+      "base_price": 3816.0,
+      "latest_price": 3933.0,
+      "benchmark_pnl_pct": 0.03066,
+      "actual_pnl_pct": 0.021558,
+      "evaluation_pct": -0.009102,
+      "buy_entries": [],
+      "sell_entries": [
+        {
+          "date": "2026-12-24",
+          "sold_shares": 4300.0,
+          "sell_price": 3850.0
+        }
+      ],
+      "latest_ratio": 0.2104
+    },
+    {
+      "ticker": "4543",
+      "name": "テルモ",
+      "base_date": "2026-12-03",
+      "base_price": 2522.5,
+      "latest_price": 2749.0,
+      "benchmark_pnl_pct": 0.089792,
+      "actual_pnl_pct": 0.080448,
+      "evaluation_pct": -0.009343,
+      "buy_entries": [
+        {
+          "date": "2026-12-04",
+          "added_shares": 1900.0,
+          "entry_price": 2517.5
+        },
+        {
+          "date": "2026-12-08",
+          "added_shares": 5400.0,
+          "entry_price": 2548.5
+        },
+        {
+          "date": "2026-12-10",
+          "added_shares": 3400.0,
+          "entry_price": 2498.0
+        }
+      ],
+      "sell_entries": [
+        {
+          "date": "2026-12-24",
+          "sold_shares": 1200.0,
+          "sell_price": 2712.5
+        }
+      ],
+      "latest_ratio": 2.7792
+    },
+    {
+      "ticker": "6501",
+      "name": "日立製作所",
+      "base_date": "2026-12-03",
+      "base_price": 5545.0,
+      "latest_price": 5949.0,
+      "benchmark_pnl_pct": 0.072858,
+      "actual_pnl_pct": 0.051359,
+      "evaluation_pct": -0.021499,
+      "buy_entries": [],
+      "sell_entries": [
+        {
+          "date": "2026-12-04",
+          "sold_shares": 1300.0,
+          "sell_price": 5768.0
+        },
+        {
+          "date": "2026-12-14",
+          "sold_shares": 1900.0,
+          "sell_price": 5306.0
+        },
+        {
+          "date": "2026-12-22",
+          "sold_shares": 1500.0,
+          "sell_price": 5899.0
+        },
+        {
+          "date": "2026-12-23",
+          "sold_shares": 1000.0,
+          "sell_price": 5896.0
+        }
+      ],
+      "latest_ratio": 2.3549
+    },
+    {
       "ticker": "8830",
       "name": "住友不動産",
-      "base_date": "2026-12-02",
-      "base_price": 3476.0,
+      "base_date": "2026-12-03",
+      "base_price": 3466.0,
       "latest_price": 3726.0,
-      "benchmark_pnl_pct": 0.071922,
+      "benchmark_pnl_pct": 0.075014,
       "actual_pnl_pct": 0.05291,
-      "evaluation_pct": -0.019012,
+      "evaluation_pct": -0.022104,
       "buy_entries": [
         {
           "date": "2026-12-08",
@@ -41717,134 +41806,14 @@
       "latest_ratio": 2.6409
     },
     {
-      "ticker": "6504",
-      "name": "富士電機",
-      "base_date": "2026-12-02",
-      "base_price": 11160.0,
-      "latest_price": 12950.0,
-      "benchmark_pnl_pct": 0.160394,
-      "actual_pnl_pct": 0.139965,
-      "evaluation_pct": -0.020429,
-      "buy_entries": [],
-      "sell_entries": [
-        {
-          "date": "2026-12-03",
-          "sold_shares": 600.0,
-          "sell_price": 11360.0
-        }
-      ],
-      "latest_ratio": 0.3117
-    },
-    {
-      "ticker": "9984",
-      "name": "ソフトバンクグループ",
-      "base_date": "2026-12-02",
-      "base_price": 3235.0,
-      "latest_price": 4377.0,
-      "benchmark_pnl_pct": 0.353014,
-      "actual_pnl_pct": 0.319168,
-      "evaluation_pct": -0.033846,
-      "buy_entries": [],
-      "sell_entries": [
-        {
-          "date": "2026-12-14",
-          "sold_shares": 2300.0,
-          "sell_price": 3318.0
-        }
-      ],
-      "latest_ratio": 0.0702
-    },
-    {
-      "ticker": "4568",
-      "name": "第一三共",
-      "base_date": "2026-12-02",
-      "base_price": 2853.5,
-      "latest_price": 3015.0,
-      "benchmark_pnl_pct": 0.056597,
-      "actual_pnl_pct": 0.021533,
-      "evaluation_pct": -0.035064,
-      "buy_entries": [
-        {
-          "date": "2026-12-04",
-          "added_shares": 3800.0,
-          "entry_price": 2879.5
-        },
-        {
-          "date": "2026-12-14",
-          "added_shares": 3800.0,
-          "entry_price": 2920.0
-        },
-        {
-          "date": "2026-12-16",
-          "added_shares": 3600.0,
-          "entry_price": 2921.0
-        },
-        {
-          "date": "2026-12-22",
-          "added_shares": 1600.0,
-          "entry_price": 2931.5
-        },
-        {
-          "date": "2026-12-25",
-          "added_shares": 4700.0,
-          "entry_price": 3062.0
-        },
-        {
-          "date": "2026-12-28",
-          "added_shares": 600.0,
-          "entry_price": 3025.0
-        }
-      ],
-      "sell_entries": [],
-      "latest_ratio": 3.2901
-    },
-    {
-      "ticker": "5334",
-      "name": "日本特殊陶業",
-      "base_date": "2026-12-02",
-      "base_price": 3798.0,
-      "latest_price": 3933.0,
-      "benchmark_pnl_pct": 0.035545,
-      "actual_pnl_pct": -0.000508,
-      "evaluation_pct": -0.036053,
-      "buy_entries": [],
-      "sell_entries": [
-        {
-          "date": "2026-12-25",
-          "sold_shares": 4300.0,
-          "sell_price": 3935.0
-        }
-      ],
-      "latest_ratio": 0.2104
-    },
-    {
-      "ticker": "7202",
-      "name": "いすゞ自動車",
-      "base_date": "2026-12-02",
-      "base_price": 2065.5,
-      "latest_price": 2242.0,
-      "benchmark_pnl_pct": 0.085451,
-      "actual_pnl_pct": 0.047174,
-      "evaluation_pct": -0.038277,
-      "buy_entries": [
-        {
-          "date": "2026-12-16",
-          "added_shares": 3400.0,
-          "entry_price": 2141.0
-        }
-      ],
-      "sell_entries": [],
-      "latest_ratio": 3.418
-    },
-    {
       "ticker": "6961",
       "name": "エンプラス",
-      "base_date": "2026-12-02",
-      "base_price": 8490.0,
+      "base_date": "2026-12-03",
+      "base_price": 8600.0,
       "latest_price": 9700.0,
-      "benchmark_pnl_pct": 0.142521,
+      "benchmark_pnl_pct": 0.127907,
       "actual_pnl_pct": 0.104223,
-      "evaluation_pct": -0.038298,
+      "evaluation_pct": -0.023684,
       "buy_entries": [
         {
           "date": "2026-12-04",
@@ -41871,53 +41840,87 @@
       "latest_ratio": 1.5307
     },
     {
-      "ticker": "6501",
-      "name": "日立製作所",
-      "base_date": "2026-12-02",
-      "base_price": 5372.0,
-      "latest_price": 5949.0,
-      "benchmark_pnl_pct": 0.107409,
-      "actual_pnl_pct": 0.065102,
-      "evaluation_pct": -0.042306,
-      "buy_entries": [],
-      "sell_entries": [
-        {
-          "date": "2026-12-03",
-          "sold_shares": 10100.0,
-          "sell_price": 5545.0
-        },
+      "ticker": "4568",
+      "name": "第一三共",
+      "base_date": "2026-12-03",
+      "base_price": 2856.0,
+      "latest_price": 3015.0,
+      "benchmark_pnl_pct": 0.055672,
+      "actual_pnl_pct": 0.02595,
+      "evaluation_pct": -0.029722,
+      "buy_entries": [
         {
           "date": "2026-12-04",
-          "sold_shares": 1300.0,
-          "sell_price": 5768.0
+          "added_shares": 3800.0,
+          "entry_price": 2879.5
         },
         {
           "date": "2026-12-14",
-          "sold_shares": 1900.0,
-          "sell_price": 5306.0
+          "added_shares": 3800.0,
+          "entry_price": 2920.0
+        },
+        {
+          "date": "2026-12-16",
+          "added_shares": 3600.0,
+          "entry_price": 2921.0
         },
         {
           "date": "2026-12-22",
-          "sold_shares": 1500.0,
-          "sell_price": 5899.0
+          "added_shares": 1600.0,
+          "entry_price": 2931.5
+        },
+        {
+          "date": "2026-12-24",
+          "added_shares": 4700.0,
+          "entry_price": 3010.0
+        },
+        {
+          "date": "2026-12-28",
+          "added_shares": 600.0,
+          "entry_price": 3025.0
+        }
+      ],
+      "sell_entries": [],
+      "latest_ratio": 3.2901
+    },
+    {
+      "ticker": "7203",
+      "name": "トヨタ自動車",
+      "base_date": "2026-12-03",
+      "base_price": 3409.0,
+      "latest_price": 3554.0,
+      "benchmark_pnl_pct": 0.042534,
+      "actual_pnl_pct": 0.009198,
+      "evaluation_pct": -0.033337,
+      "buy_entries": [],
+      "sell_entries": [
+        {
+          "date": "2026-12-07",
+          "sold_shares": 1900.0,
+          "sell_price": 3474.0
+        },
+        {
+          "date": "2026-12-22",
+          "sold_shares": 600.0,
+          "sell_price": 3440.0
         },
         {
           "date": "2026-12-23",
-          "sold_shares": 1000.0,
-          "sell_price": 5896.0
+          "sold_shares": 2800.0,
+          "sell_price": 3573.0
         }
       ],
-      "latest_ratio": 2.3549
+      "latest_ratio": 4.9714
     },
     {
       "ticker": "4684",
       "name": "オービック",
-      "base_date": "2026-12-02",
-      "base_price": 6422.0,
+      "base_date": "2026-12-03",
+      "base_price": 6524.0,
       "latest_price": 6847.0,
-      "benchmark_pnl_pct": 0.066179,
-      "actual_pnl_pct": 0.012063,
-      "evaluation_pct": -0.054116,
+      "benchmark_pnl_pct": 0.04951,
+      "actual_pnl_pct": 0.010124,
+      "evaluation_pct": -0.039385,
       "buy_entries": [],
       "sell_entries": [
         {
@@ -41956,9 +41959,9 @@
           "sell_price": 6859.0
         },
         {
-          "date": "2026-12-25",
+          "date": "2026-12-24",
           "sold_shares": 5400.0,
-          "sell_price": 6757.0
+          "sell_price": 6796.0
         },
         {
           "date": "2026-12-28",
@@ -41969,14 +41972,52 @@
       "latest_ratio": 1.172
     },
     {
+      "ticker": "7202",
+      "name": "いすゞ自動車",
+      "base_date": "2026-12-03",
+      "base_price": 2060.5,
+      "latest_price": 2242.0,
+      "benchmark_pnl_pct": 0.088085,
+      "actual_pnl_pct": 0.047174,
+      "evaluation_pct": -0.040911,
+      "buy_entries": [
+        {
+          "date": "2026-12-16",
+          "added_shares": 3400.0,
+          "entry_price": 2141.0
+        }
+      ],
+      "sell_entries": [],
+      "latest_ratio": 3.418
+    },
+    {
+      "ticker": "5101",
+      "name": "横浜ゴム",
+      "base_date": "2026-12-03",
+      "base_price": 7074.0,
+      "latest_price": 7520.0,
+      "benchmark_pnl_pct": 0.063048,
+      "actual_pnl_pct": 0.020491,
+      "evaluation_pct": -0.042557,
+      "buy_entries": [
+        {
+          "date": "2026-12-10",
+          "added_shares": 300.0,
+          "entry_price": 7369.0
+        }
+      ],
+      "sell_entries": [],
+      "latest_ratio": 1.8303
+    },
+    {
       "ticker": "1944",
       "name": "きんでん",
-      "base_date": "2026-12-02",
-      "base_price": 6188.0,
+      "base_date": "2026-12-03",
+      "base_price": 6177.0,
       "latest_price": 6941.0,
-      "benchmark_pnl_pct": 0.121687,
+      "benchmark_pnl_pct": 0.123685,
       "actual_pnl_pct": 0.061802,
-      "evaluation_pct": -0.059885,
+      "evaluation_pct": -0.061883,
       "buy_entries": [],
       "sell_entries": [
         {
@@ -41988,14 +42029,33 @@
       "latest_ratio": 1.3923
     },
     {
+      "ticker": "9984",
+      "name": "ソフトバンクグループ",
+      "base_date": "2026-12-03",
+      "base_price": 3135.0,
+      "latest_price": 4377.0,
+      "benchmark_pnl_pct": 0.396172,
+      "actual_pnl_pct": 0.319168,
+      "evaluation_pct": -0.077004,
+      "buy_entries": [],
+      "sell_entries": [
+        {
+          "date": "2026-12-14",
+          "sold_shares": 2300.0,
+          "sell_price": 3318.0
+        }
+      ],
+      "latest_ratio": 0.0702
+    },
+    {
       "ticker": "6702",
       "name": "富士通",
-      "base_date": "2026-12-02",
-      "base_price": 3601.0,
+      "base_date": "2026-12-03",
+      "base_price": 3643.0,
       "latest_price": 4198.0,
-      "benchmark_pnl_pct": 0.165787,
+      "benchmark_pnl_pct": 0.152347,
       "actual_pnl_pct": 0.070196,
-      "evaluation_pct": -0.095591,
+      "evaluation_pct": -0.082151,
       "buy_entries": [
         {
           "date": "2026-12-17",
@@ -42020,12 +42080,12 @@
     {
       "ticker": "5631",
       "name": "日本製鋼所",
-      "base_date": "2026-12-02",
-      "base_price": 5046.0,
+      "base_date": "2026-12-03",
+      "base_price": 5137.0,
       "latest_price": 5861.0,
-      "benchmark_pnl_pct": 0.161514,
+      "benchmark_pnl_pct": 0.140938,
       "actual_pnl_pct": 0.043492,
-      "evaluation_pct": -0.118022,
+      "evaluation_pct": -0.097446,
       "buy_entries": [],
       "sell_entries": [
         {
@@ -42052,14 +42112,33 @@
       "latest_ratio": 1.4422
     },
     {
+      "ticker": "3774",
+      "name": "インターネットイニシアティブ",
+      "base_date": "2026-12-03",
+      "base_price": 3888.0,
+      "latest_price": 4306.0,
+      "benchmark_pnl_pct": 0.10751,
+      "actual_pnl_pct": 0.000465,
+      "evaluation_pct": -0.107046,
+      "buy_entries": [
+        {
+          "date": "2026-12-22",
+          "added_shares": 400.0,
+          "entry_price": 4304.0
+        }
+      ],
+      "sell_entries": [],
+      "latest_ratio": 0.9559
+    },
+    {
       "ticker": "6480",
       "name": "日本トムソン",
-      "base_date": "2026-12-02",
-      "base_price": 1400.0,
+      "base_date": "2026-12-03",
+      "base_price": 1407.0,
       "latest_price": 1837.0,
-      "benchmark_pnl_pct": 0.312143,
-      "actual_pnl_pct": 0.189825,
-      "evaluation_pct": -0.122318,
+      "benchmark_pnl_pct": 0.305615,
+      "actual_pnl_pct": 0.194128,
+      "evaluation_pct": -0.111486,
       "buy_entries": [
         {
           "date": "2026-12-17",
@@ -42079,9 +42158,9 @@
           "sell_price": 1714.0
         },
         {
-          "date": "2026-12-25",
+          "date": "2026-12-24",
           "sold_shares": 1100.0,
-          "sell_price": 1788.0
+          "sell_price": 1708.0
         }
       ],
       "latest_ratio": 0.5994
@@ -42089,12 +42168,12 @@
     {
       "ticker": "6954",
       "name": "ファナック",
-      "base_date": "2026-12-02",
-      "base_price": 5529.0,
+      "base_date": "2026-12-03",
+      "base_price": 5592.0,
       "latest_price": 6330.0,
-      "benchmark_pnl_pct": 0.144872,
+      "benchmark_pnl_pct": 0.131974,
       "actual_pnl_pct": 0.019066,
-      "evaluation_pct": -0.125806,
+      "evaluation_pct": -0.112908,
       "buy_entries": [],
       "sell_entries": [
         {
@@ -42111,39 +42190,20 @@
       "latest_ratio": 2.0316
     },
     {
-      "ticker": "3774",
-      "name": "インターネットイニシアティブ",
-      "base_date": "2026-12-02",
-      "base_price": 3759.0,
-      "latest_price": 4306.0,
-      "benchmark_pnl_pct": 0.145517,
-      "actual_pnl_pct": 0.000465,
-      "evaluation_pct": -0.145053,
-      "buy_entries": [
-        {
-          "date": "2026-12-22",
-          "added_shares": 400.0,
-          "entry_price": 4304.0
-        }
-      ],
-      "sell_entries": [],
-      "latest_ratio": 0.9559
-    },
-    {
       "ticker": "4022",
       "name": "ラサ工業",
-      "base_date": "2026-12-02",
-      "base_price": 1316.0,
+      "base_date": "2026-12-03",
+      "base_price": 1321.0,
       "latest_price": 1570.0,
-      "benchmark_pnl_pct": 0.193009,
-      "actual_pnl_pct": 0.02861,
-      "evaluation_pct": -0.164399,
+      "benchmark_pnl_pct": 0.188494,
+      "actual_pnl_pct": 0.056488,
+      "evaluation_pct": -0.132005,
       "buy_entries": [],
       "sell_entries": [
         {
-          "date": "2026-12-25",
+          "date": "2026-12-24",
           "sold_shares": 1900.0,
-          "sell_price": 1521.0
+          "sell_price": 1445.0
         },
         {
           "date": "2026-12-28",
@@ -43252,6 +43312,12 @@
           "price": 2356.5
         },
         {
+          "date": "2026-12-24",
+          "ratio": 6.8795,
+          "shares": 105800.0,
+          "price": 2303.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 6.7194,
           "shares": 105800.0,
@@ -44372,6 +44438,12 @@
           "ratio": 5.9944,
           "shares": 24000.0,
           "price": 9150.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 6.2273,
+          "shares": 24000.0,
+          "price": 9190.0
         },
         {
           "date": "2026-12-25",
@@ -45496,6 +45568,12 @@
           "price": 3573.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 5.3085,
+          "shares": 52300.0,
+          "price": 3595.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 5.0907,
           "shares": 52300.0,
@@ -46616,6 +46694,12 @@
           "ratio": 3.8705,
           "shares": 33300.0,
           "price": 4258.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 4.0071,
+          "shares": 33300.0,
+          "price": 4262.0
         },
         {
           "date": "2026-12-25",
@@ -47740,6 +47824,12 @@
           "price": 15600.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 3.4547,
+          "shares": 8000.0,
+          "price": 15295.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 3.4329,
           "shares": 8000.0,
@@ -48860,6 +48950,12 @@
           "ratio": 3.3666,
           "shares": 31600.0,
           "price": 3903.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 3.6382,
+          "shares": 33100.0,
+          "price": 3893.0
         },
         {
           "date": "2026-12-25",
@@ -49984,6 +50080,12 @@
           "price": 2187.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 3.5438,
+          "shares": 57000.0,
+          "price": 2202.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 3.4936,
           "shares": 57000.0,
@@ -51104,6 +51206,12 @@
           "ratio": 2.9052,
           "shares": 35500.0,
           "price": 2998.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 3.4164,
+          "shares": 40200.0,
+          "price": 3010.0
         },
         {
           "date": "2026-12-25",
@@ -52228,6 +52336,12 @@
           "price": 4104.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 3.3039,
+          "shares": 28900.0,
+          "price": 4049.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 3.2669,
           "shares": 28900.0,
@@ -53348,6 +53462,12 @@
           "ratio": 3.3146,
           "shares": 23800.0,
           "price": 5102.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 3.4056,
+          "shares": 23800.0,
+          "price": 5068.0
         },
         {
           "date": "2026-12-25",
@@ -54472,6 +54592,12 @@
           "price": 7322.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 2.989,
+          "shares": 14600.0,
+          "price": 7251.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 2.9106,
           "shares": 14600.0,
@@ -55592,6 +55718,12 @@
           "ratio": 2.8094,
           "shares": 39000.0,
           "price": 2639.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 2.8949,
+          "shares": 37800.0,
+          "price": 2712.5
         },
         {
           "date": "2026-12-25",
@@ -56716,6 +56848,12 @@
           "price": 3688.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 2.7384,
+          "shares": 26500.0,
+          "price": 3660.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 2.6731,
           "shares": 26500.0,
@@ -57836,6 +57974,12 @@
           "ratio": 0.7493,
           "shares": 1100.0,
           "price": 24955.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 0.7665,
+          "shares": 1100.0,
+          "price": 24680.0
         },
         {
           "date": "2026-12-25",
@@ -58960,6 +59104,12 @@
           "price": 5896.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 2.419,
+          "shares": 14800.0,
+          "price": 5789.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 2.3842,
           "shares": 14800.0,
@@ -60080,6 +60230,12 @@
           "ratio": 2.3151,
           "shares": 25500.0,
           "price": 3326.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 2.3299,
+          "shares": 24400.0,
+          "price": 3382.0
         },
         {
           "date": "2026-12-25",
@@ -61204,6 +61360,12 @@
           "price": 2886.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 2.0174,
+          "shares": 24600.0,
+          "price": 2904.5
+        },
+        {
           "date": "2026-12-25",
           "ratio": 1.9825,
           "shares": 24600.0,
@@ -62324,6 +62486,12 @@
           "ratio": 1.9907,
           "shares": 43800.0,
           "price": 1665.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 2.0491,
+          "shares": 43800.0,
+          "price": 1657.0
         },
         {
           "date": "2026-12-25",
@@ -63448,6 +63616,12 @@
           "price": 6154.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 2.1466,
+          "shares": 12600.0,
+          "price": 6034.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 2.1524,
           "shares": 12600.0,
@@ -64568,6 +64742,12 @@
           "ratio": 1.9053,
           "shares": 25700.0,
           "price": 2716.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 1.9312,
+          "shares": 25700.0,
+          "price": 2661.5
         },
         {
           "date": "2026-12-25",
@@ -65692,6 +65872,12 @@
           "price": 7630.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 1.9463,
+          "shares": 9100.0,
+          "price": 7575.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 1.9207,
           "shares": 9100.0,
@@ -66809,6 +66995,12 @@
         },
         {
           "date": "2026-12-23",
+          "ratio": null,
+          "shares": null,
+          "price": null
+        },
+        {
+          "date": "2026-12-24",
           "ratio": null,
           "shares": null,
           "price": null
@@ -67936,6 +68128,12 @@
           "price": 1364.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 1.8766,
+          "shares": 48800.0,
+          "price": 1362.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 1.8272,
           "shares": 48800.0,
@@ -69056,6 +69254,12 @@
           "ratio": 1.6504,
           "shares": 5100.0,
           "price": 11855.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 1.7042,
+          "shares": 5100.0,
+          "price": 11835.0
         },
         {
           "date": "2026-12-25",
@@ -70180,6 +70384,12 @@
           "price": 9140.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 1.5209,
+          "shares": 5900.0,
+          "price": 9130.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 1.4927,
           "shares": 5900.0,
@@ -71300,6 +71510,12 @@
           "ratio": 1.5468,
           "shares": 23300.0,
           "price": 2432.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 1.5789,
+          "shares": 23300.0,
+          "price": 2400.0
         },
         {
           "date": "2026-12-25",
@@ -72424,6 +72640,12 @@
           "price": 5566.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 2.0865,
+          "shares": 13400.0,
+          "price": 5515.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 1.5692,
           "shares": 10300.0,
@@ -73544,6 +73766,12 @@
           "ratio": 1.3023,
           "shares": 30700.0,
           "price": 1554.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 1.3505,
+          "shares": 30700.0,
+          "price": 1558.0
         },
         {
           "date": "2026-12-25",
@@ -74668,6 +74896,12 @@
           "price": 3785.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 1.5055,
+          "shares": 14200.0,
+          "price": 3755.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 1.4732,
           "shares": 14200.0,
@@ -75788,6 +76022,12 @@
           "ratio": 1.3551,
           "shares": 7500.0,
           "price": 6619.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 1.4018,
+          "shares": 7500.0,
+          "price": 6620.0
         },
         {
           "date": "2026-12-25",
@@ -76912,6 +77152,12 @@
           "price": 5610.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 1.3743,
+          "shares": 8600.0,
+          "price": 5660.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 1.3672,
           "shares": 8600.0,
@@ -78032,6 +78278,12 @@
           "ratio": 1.3025,
           "shares": 17100.0,
           "price": 2790.5
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 1.3142,
+          "shares": 17100.0,
+          "price": 2722.0
         },
         {
           "date": "2026-12-25",
@@ -79156,6 +79408,12 @@
           "price": 23720.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 1.1251,
+          "shares": 1700.0,
+          "price": 23440.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 1.0895,
           "shares": 1700.0,
@@ -80276,6 +80534,12 @@
           "ratio": 2.3778,
           "shares": 12700.0,
           "price": 6859.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 1.4007,
+          "shares": 7300.0,
+          "price": 6796.0
         },
         {
           "date": "2026-12-25",
@@ -81400,6 +81664,12 @@
           "price": 1671.5
         },
         {
+          "date": "2026-12-24",
+          "ratio": 1.1729,
+          "shares": 25300.0,
+          "price": 1642.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 1.1557,
           "shares": 25300.0,
@@ -82520,6 +82790,12 @@
           "ratio": 1.6908,
           "shares": 3800.0,
           "price": 16300.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 1.2028,
+          "shares": 2600.0,
+          "price": 16385.0
         },
         {
           "date": "2026-12-25",
@@ -83644,6 +83920,12 @@
           "price": 4923.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 1.0562,
+          "shares": 7800.0,
+          "price": 4796.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 1.0263,
           "shares": 7800.0,
@@ -84764,6 +85046,12 @@
           "ratio": 0.9522,
           "shares": 8300.0,
           "price": 4203.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 0.9732,
+          "shares": 8300.0,
+          "price": 4153.0
         },
         {
           "date": "2026-12-25",
@@ -85888,6 +86176,12 @@
           "price": 580.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 0.6936,
+          "shares": 42400.0,
+          "price": 579.4
+        },
+        {
           "date": "2026-12-25",
           "ratio": 0.6736,
           "shares": 42400.0,
@@ -87008,6 +87302,12 @@
           "ratio": 0.6085,
           "shares": 13300.0,
           "price": 1676.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 0.5883,
+          "shares": 12200.0,
+          "price": 1708.0
         },
         {
           "date": "2026-12-25",
@@ -88132,6 +88432,12 @@
           "price": 2345.5
         },
         {
+          "date": "2026-12-24",
+          "ratio": 0.6089,
+          "shares": 9200.0,
+          "price": 2344.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 0.5924,
           "shares": 9200.0,
@@ -89252,6 +89558,12 @@
           "ratio": 0.5472,
           "shares": 8300.0,
           "price": 2415.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 0.5627,
+          "shares": 8300.0,
+          "price": 2401.0
         },
         {
           "date": "2026-12-25",
@@ -90376,6 +90688,12 @@
           "price": 3544.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 0.188,
+          "shares": 1900.0,
+          "price": 3504.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 0.1824,
           "shares": 1900.0,
@@ -91496,6 +91814,12 @@
           "ratio": 0.499,
           "shares": 3300.0,
           "price": 5540.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 0.5137,
+          "shares": 3300.0,
+          "price": 5513.0
         },
         {
           "date": "2026-12-25",
@@ -92620,6 +92944,12 @@
           "price": 2024.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 0.5013,
+          "shares": 8800.0,
+          "price": 2017.5
+        },
+        {
           "date": "2026-12-25",
           "ratio": 0.4903,
           "shares": 8800.0,
@@ -93740,6 +94070,12 @@
           "ratio": 0.4586,
           "shares": 10000.0,
           "price": 1680.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 0.4711,
+          "shares": 10000.0,
+          "price": 1668.5
         },
         {
           "date": "2026-12-25",
@@ -94864,6 +95200,12 @@
           "price": 1750.5
         },
         {
+          "date": "2026-12-24",
+          "ratio": 0.4489,
+          "shares": 9000.0,
+          "price": 1766.5
+        },
+        {
           "date": "2026-12-25",
           "ratio": 0.439,
           "shares": 9000.0,
@@ -95984,6 +96326,12 @@
           "ratio": 0.4429,
           "shares": 24000.0,
           "price": 676.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 0.4459,
+          "shares": 24000.0,
+          "price": 658.0
         },
         {
           "date": "2026-12-25",
@@ -97108,6 +97456,12 @@
           "price": 3042.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 0.4277,
+          "shares": 5000.0,
+          "price": 3030.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 0.4195,
           "shares": 5000.0,
@@ -98230,6 +98584,12 @@
           "price": 5348.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 0.3757,
+          "shares": 2500.0,
+          "price": 5322.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 0.3718,
           "shares": 2500.0,
@@ -99349,6 +99709,12 @@
           "date": "2026-12-23",
           "ratio": 0.4891,
           "shares": 12400.0,
+          "price": 1445.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 0.4284,
+          "shares": 10500.0,
           "price": 1445.0
         },
         {
@@ -100474,6 +100840,12 @@
           "price": 1744.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 0.3519,
+          "shares": 7200.0,
+          "price": 1731.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 0.3444,
           "shares": 7200.0,
@@ -101594,6 +101966,12 @@
           "ratio": 0.3418,
           "shares": 6800.0,
           "price": 1841.5
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 0.3495,
+          "shares": 6800.0,
+          "price": 1820.5
         },
         {
           "date": "2026-12-25",
@@ -102718,6 +103096,12 @@
           "price": 2895.5
         },
         {
+          "date": "2026-12-24",
+          "ratio": 0.3375,
+          "shares": 4100.0,
+          "price": 2915.5
+        },
+        {
           "date": "2026-12-25",
           "ratio": 0.3352,
           "shares": 4100.0,
@@ -103838,6 +104222,12 @@
           "ratio": 0.3079,
           "shares": 900.0,
           "price": 12535.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 0.3156,
+          "shares": 900.0,
+          "price": 12420.0
         },
         {
           "date": "2026-12-25",
@@ -104962,6 +105352,12 @@
           "price": 6109.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 0.3115,
+          "shares": 1800.0,
+          "price": 6129.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 0.3047,
           "shares": 1800.0,
@@ -106082,6 +106478,12 @@
           "ratio": 0.4036,
           "shares": 2700.0,
           "price": 5476.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 0.2699,
+          "shares": 1800.0,
+          "price": 5311.0
         },
         {
           "date": "2026-12-25",
@@ -107206,6 +107608,12 @@
           "price": 6256.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 0.2275,
+          "shares": 1300.0,
+          "price": 6199.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 0.2226,
           "shares": 1300.0,
@@ -108326,6 +108734,12 @@
           "ratio": 0.2147,
           "shares": 1600.0,
           "price": 4915.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 0.2216,
+          "shares": 1600.0,
+          "price": 4905.0
         },
         {
           "date": "2026-12-25",
@@ -109450,6 +109864,12 @@
           "price": 3837.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 0.2174,
+          "shares": 2000.0,
+          "price": 3850.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 0.2157,
           "shares": 2000.0,
@@ -110570,6 +110990,12 @@
           "ratio": 0.5285,
           "shares": 8200.0,
           "price": 2361.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 0.2174,
+          "shares": 3300.0,
+          "price": 2333.0
         },
         {
           "date": "2026-12-25",
@@ -111694,6 +112120,12 @@
           "price": 77250.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 0.2154,
+          "shares": 100.0,
+          "price": 76280.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 0.2085,
           "shares": 100.0,
@@ -112814,6 +113246,12 @@
           "ratio": 0.1262,
           "shares": 1800.0,
           "price": 2568.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 0.1292,
+          "shares": 1800.0,
+          "price": 2541.5
         },
         {
           "date": "2026-12-25",
@@ -113938,6 +114376,12 @@
           "price": 3706.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 0.1248,
+          "shares": 1200.0,
+          "price": 3684.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 0.1231,
           "shares": 1200.0,
@@ -115058,6 +115502,12 @@
           "ratio": 0.1139,
           "shares": 5600.0,
           "price": 745.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 0.1176,
+          "shares": 5600.0,
+          "price": 743.7
         },
         {
           "date": "2026-12-25",
@@ -116182,6 +116632,12 @@
           "price": 11260.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 0.0938,
+          "shares": 300.0,
+          "price": 11075.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 0.0918,
           "shares": 300.0,
@@ -117304,6 +117760,12 @@
           "price": 28885.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 0.0767,
+          "shares": 100.0,
+          "price": 27155.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 0.0746,
           "shares": 100.0,
@@ -118422,6 +118884,12 @@
         {
           "date": "2026-12-23",
           "ratio": 0.0725,
+          "shares": 600.0,
+          "price": 4429.0
+        },
+        {
+          "date": "2026-12-24",
+          "ratio": 0.075,
           "shares": 600.0,
           "price": 4429.0
         },
@@ -119548,6 +120016,12 @@
           "price": 8270.0
         },
         {
+          "date": "2026-12-24",
+          "ratio": 0.0228,
+          "shares": 100.0,
+          "price": 8061.0
+        },
+        {
           "date": "2026-12-25",
           "ratio": 0.0224,
           "shares": 100.0,
@@ -120305,6 +120779,10 @@
         "close": 2356.5
       },
       {
+        "date": "2026-12-24",
+        "close": 2303.0
+      },
+      {
         "date": "2026-12-25",
         "close": 2317.0
       },
@@ -121049,6 +121527,10 @@
       {
         "date": "2026-12-23",
         "close": 9150.0
+      },
+      {
+        "date": "2026-12-24",
+        "close": 9190.0
       },
       {
         "date": "2026-12-25",
@@ -121797,6 +122279,10 @@
         "close": 3573.0
       },
       {
+        "date": "2026-12-24",
+        "close": 3595.0
+      },
+      {
         "date": "2026-12-25",
         "close": 3551.0
       },
@@ -122541,6 +123027,10 @@
       {
         "date": "2026-12-23",
         "close": 4258.0
+      },
+      {
+        "date": "2026-12-24",
+        "close": 4262.0
       },
       {
         "date": "2026-12-25",
@@ -123289,6 +123779,10 @@
         "close": 15600.0
       },
       {
+        "date": "2026-12-24",
+        "close": 15295.0
+      },
+      {
         "date": "2026-12-25",
         "close": 15655.0
       },
@@ -124033,6 +124527,10 @@
       {
         "date": "2026-12-23",
         "close": 3903.0
+      },
+      {
+        "date": "2026-12-24",
+        "close": 3893.0
       },
       {
         "date": "2026-12-25",
@@ -124781,6 +125279,10 @@
         "close": 2187.0
       },
       {
+        "date": "2026-12-24",
+        "close": 2202.0
+      },
+      {
         "date": "2026-12-25",
         "close": 2236.0
       },
@@ -125525,6 +126027,10 @@
       {
         "date": "2026-12-23",
         "close": 2998.0
+      },
+      {
+        "date": "2026-12-24",
+        "close": 3010.0
       },
       {
         "date": "2026-12-25",
@@ -126273,6 +126779,10 @@
         "close": 4104.0
       },
       {
+        "date": "2026-12-24",
+        "close": 4049.0
+      },
+      {
         "date": "2026-12-25",
         "close": 4124.0
       },
@@ -126901,6 +127411,10 @@
       {
         "date": "2026-12-23",
         "close": 5102.0
+      },
+      {
+        "date": "2026-12-24",
+        "close": 5068.0
       },
       {
         "date": "2026-12-25",
@@ -127649,6 +128163,10 @@
         "close": 7322.0
       },
       {
+        "date": "2026-12-24",
+        "close": 7251.0
+      },
+      {
         "date": "2026-12-25",
         "close": 7273.0
       },
@@ -127797,6 +128315,10 @@
       {
         "date": "2026-12-23",
         "close": 2639.0
+      },
+      {
+        "date": "2026-12-24",
+        "close": 2712.5
       },
       {
         "date": "2026-12-25",
@@ -128545,6 +129067,10 @@
         "close": 3688.0
       },
       {
+        "date": "2026-12-24",
+        "close": 3660.0
+      },
+      {
         "date": "2026-12-25",
         "close": 3680.0
       },
@@ -129289,6 +129815,10 @@
       {
         "date": "2026-12-23",
         "close": 24955.0
+      },
+      {
+        "date": "2026-12-24",
+        "close": 24680.0
       },
       {
         "date": "2026-12-25",
@@ -130037,6 +130567,10 @@
         "close": 5896.0
       },
       {
+        "date": "2026-12-24",
+        "close": 5789.0
+      },
+      {
         "date": "2026-12-25",
         "close": 5877.0
       },
@@ -130783,6 +131317,10 @@
         "close": 3326.0
       },
       {
+        "date": "2026-12-24",
+        "close": 3382.0
+      },
+      {
         "date": "2026-12-25",
         "close": 3380.0
       },
@@ -131325,6 +131863,10 @@
         "close": 2886.0
       },
       {
+        "date": "2026-12-24",
+        "close": 2904.5
+      },
+      {
         "date": "2026-12-25",
         "close": 2940.0
       },
@@ -131497,6 +132039,10 @@
       {
         "date": "2026-12-23",
         "close": 1665.0
+      },
+      {
+        "date": "2026-12-24",
+        "close": 1657.0
       },
       {
         "date": "2026-12-25",
@@ -132239,6 +132785,10 @@
       {
         "date": "2026-12-23",
         "close": 6154.0
+      },
+      {
+        "date": "2026-12-24",
+        "close": 6034.0
       },
       {
         "date": "2026-12-25",
@@ -132987,6 +133537,10 @@
         "close": 2716.0
       },
       {
+        "date": "2026-12-24",
+        "close": 2661.5
+      },
+      {
         "date": "2026-12-25",
         "close": 2686.0
       },
@@ -133241,6 +133795,10 @@
         "close": 7630.0
       },
       {
+        "date": "2026-12-24",
+        "close": 7575.0
+      },
+      {
         "date": "2026-12-25",
         "close": 7700.0
       },
@@ -133375,6 +133933,10 @@
       {
         "date": "2026-12-23",
         "close": 1364.0
+      },
+      {
+        "date": "2026-12-24",
+        "close": 1362.0
       },
       {
         "date": "2026-12-25",
@@ -133983,6 +134545,10 @@
         "close": 11855.0
       },
       {
+        "date": "2026-12-24",
+        "close": 11835.0
+      },
+      {
         "date": "2026-12-25",
         "close": 11840.0
       },
@@ -134383,6 +134949,10 @@
       {
         "date": "2026-12-23",
         "close": 9140.0
+      },
+      {
+        "date": "2026-12-24",
+        "close": 9130.0
       },
       {
         "date": "2026-12-25",
@@ -135131,6 +135701,10 @@
         "close": 2432.0
       },
       {
+        "date": "2026-12-24",
+        "close": 2400.0
+      },
+      {
         "date": "2026-12-25",
         "close": 2441.0
       },
@@ -135875,6 +136449,10 @@
       {
         "date": "2026-12-23",
         "close": 5566.0
+      },
+      {
+        "date": "2026-12-24",
+        "close": 5515.0
       },
       {
         "date": "2026-12-25",
@@ -136623,6 +137201,10 @@
         "close": 1554.0
       },
       {
+        "date": "2026-12-24",
+        "close": 1558.0
+      },
+      {
         "date": "2026-12-25",
         "close": 1570.0
       },
@@ -137087,6 +137669,10 @@
       {
         "date": "2026-12-23",
         "close": 3785.0
+      },
+      {
+        "date": "2026-12-24",
+        "close": 3755.0
       },
       {
         "date": "2026-12-25",
@@ -137625,6 +138211,10 @@
       {
         "date": "2026-12-23",
         "close": 6619.0
+      },
+      {
+        "date": "2026-12-24",
+        "close": 6620.0
       },
       {
         "date": "2026-12-25",
@@ -138373,6 +138963,10 @@
         "close": 5610.0
       },
       {
+        "date": "2026-12-24",
+        "close": 5660.0
+      },
+      {
         "date": "2026-12-25",
         "close": 5800.0
       },
@@ -138669,6 +139263,10 @@
       {
         "date": "2026-12-23",
         "close": 2790.5
+      },
+      {
+        "date": "2026-12-24",
+        "close": 2722.0
       },
       {
         "date": "2026-12-25",
@@ -139417,6 +140015,10 @@
         "close": 23720.0
       },
       {
+        "date": "2026-12-24",
+        "close": 23440.0
+      },
+      {
         "date": "2026-12-25",
         "close": 23380.0
       },
@@ -140161,6 +140763,10 @@
       {
         "date": "2026-12-23",
         "close": 6859.0
+      },
+      {
+        "date": "2026-12-24",
+        "close": 6796.0
       },
       {
         "date": "2026-12-25",
@@ -140909,6 +141515,10 @@
         "close": 1671.5
       },
       {
+        "date": "2026-12-24",
+        "close": 1642.0
+      },
+      {
         "date": "2026-12-25",
         "close": 1666.5
       },
@@ -141655,6 +142265,10 @@
         "close": 16300.0
       },
       {
+        "date": "2026-12-24",
+        "close": 16385.0
+      },
+      {
         "date": "2026-12-25",
         "close": 16290.0
       },
@@ -142153,6 +142767,10 @@
         "close": 4923.0
       },
       {
+        "date": "2026-12-24",
+        "close": 4796.0
+      },
+      {
         "date": "2026-12-25",
         "close": 4800.0
       },
@@ -142373,6 +142991,10 @@
       {
         "date": "2026-12-23",
         "close": 4203.0
+      },
+      {
+        "date": "2026-12-24",
+        "close": 4153.0
       },
       {
         "date": "2026-12-25",
@@ -143121,6 +143743,10 @@
         "close": 580.0
       },
       {
+        "date": "2026-12-24",
+        "close": 579.4
+      },
+      {
         "date": "2026-12-25",
         "close": 579.6
       },
@@ -143453,6 +144079,10 @@
       {
         "date": "2026-12-23",
         "close": 1676.0
+      },
+      {
+        "date": "2026-12-24",
+        "close": 1708.0
       },
       {
         "date": "2026-12-25",
@@ -144201,6 +144831,10 @@
         "close": 2345.5
       },
       {
+        "date": "2026-12-24",
+        "close": 2344.0
+      },
+      {
         "date": "2026-12-25",
         "close": 2349.0
       },
@@ -144619,6 +145253,10 @@
         "close": 2415.0
       },
       {
+        "date": "2026-12-24",
+        "close": 2401.0
+      },
+      {
         "date": "2026-12-25",
         "close": 2418.5
       },
@@ -144927,6 +145565,10 @@
       {
         "date": "2026-12-23",
         "close": 3544.0
+      },
+      {
+        "date": "2026-12-24",
+        "close": 3504.0
       },
       {
         "date": "2026-12-25",
@@ -145675,6 +146317,10 @@
         "close": 5540.0
       },
       {
+        "date": "2026-12-24",
+        "close": 5513.0
+      },
+      {
         "date": "2026-12-25",
         "close": 5512.0
       },
@@ -146419,6 +147065,10 @@
       {
         "date": "2026-12-23",
         "close": 2024.0
+      },
+      {
+        "date": "2026-12-24",
+        "close": 2017.5
       },
       {
         "date": "2026-12-25",
@@ -147167,6 +147817,10 @@
         "close": 1680.0
       },
       {
+        "date": "2026-12-24",
+        "close": 1668.5
+      },
+      {
         "date": "2026-12-25",
         "close": 1690.5
       },
@@ -147913,6 +148567,10 @@
         "close": 1750.5
       },
       {
+        "date": "2026-12-24",
+        "close": 1766.5
+      },
+      {
         "date": "2026-12-25",
         "close": 1779.5
       },
@@ -148149,6 +148807,10 @@
       {
         "date": "2026-12-23",
         "close": 676.0
+      },
+      {
+        "date": "2026-12-24",
+        "close": 658.0
       },
       {
         "date": "2026-12-25",
@@ -148897,6 +149559,10 @@
         "close": 3042.0
       },
       {
+        "date": "2026-12-24",
+        "close": 3030.0
+      },
+      {
         "date": "2026-12-25",
         "close": 3061.0
       },
@@ -149641,6 +150307,10 @@
       {
         "date": "2026-12-23",
         "close": 5348.0
+      },
+      {
+        "date": "2026-12-24",
+        "close": 5322.0
       },
       {
         "date": "2026-12-25",
@@ -150389,6 +151059,10 @@
         "close": 1445.0
       },
       {
+        "date": "2026-12-24",
+        "close": 1445.0
+      },
+      {
         "date": "2026-12-25",
         "close": 1521.0
       },
@@ -150929,6 +151603,10 @@
       {
         "date": "2026-12-23",
         "close": 1744.0
+      },
+      {
+        "date": "2026-12-24",
+        "close": 1731.0
       },
       {
         "date": "2026-12-25",
@@ -151677,6 +152355,10 @@
         "close": 1841.5
       },
       {
+        "date": "2026-12-24",
+        "close": 1820.5
+      },
+      {
         "date": "2026-12-25",
         "close": 1854.0
       },
@@ -152209,6 +152891,10 @@
       {
         "date": "2026-12-23",
         "close": 2895.5
+      },
+      {
+        "date": "2026-12-24",
+        "close": 2915.5
       },
       {
         "date": "2026-12-25",
@@ -152957,6 +153643,10 @@
         "close": 12535.0
       },
       {
+        "date": "2026-12-24",
+        "close": 12420.0
+      },
+      {
         "date": "2026-12-25",
         "close": 12665.0
       },
@@ -153701,6 +154391,10 @@
       {
         "date": "2026-12-23",
         "close": 6109.0
+      },
+      {
+        "date": "2026-12-24",
+        "close": 6129.0
       },
       {
         "date": "2026-12-25",
@@ -154449,6 +155143,10 @@
         "close": 5476.0
       },
       {
+        "date": "2026-12-24",
+        "close": 5311.0
+      },
+      {
         "date": "2026-12-25",
         "close": 5339.0
       },
@@ -155193,6 +155891,10 @@
       {
         "date": "2026-12-23",
         "close": 6256.0
+      },
+      {
+        "date": "2026-12-24",
+        "close": 6199.0
       },
       {
         "date": "2026-12-25",
@@ -155941,6 +156643,10 @@
         "close": 4915.0
       },
       {
+        "date": "2026-12-24",
+        "close": 4905.0
+      },
+      {
         "date": "2026-12-25",
         "close": 4940.0
       },
@@ -156489,6 +157195,10 @@
       {
         "date": "2026-12-23",
         "close": 3837.0
+      },
+      {
+        "date": "2026-12-24",
+        "close": 3850.0
       },
       {
         "date": "2026-12-25",
@@ -157237,6 +157947,10 @@
         "close": 2361.0
       },
       {
+        "date": "2026-12-24",
+        "close": 2333.0
+      },
+      {
         "date": "2026-12-25",
         "close": 2334.0
       },
@@ -157981,6 +158695,10 @@
       {
         "date": "2026-12-23",
         "close": 77250.0
+      },
+      {
+        "date": "2026-12-24",
+        "close": 76280.0
       },
       {
         "date": "2026-12-25",
@@ -158729,6 +159447,10 @@
         "close": 2568.0
       },
       {
+        "date": "2026-12-24",
+        "close": 2541.5
+      },
+      {
         "date": "2026-12-25",
         "close": 2662.5
       },
@@ -159473,6 +160195,10 @@
       {
         "date": "2026-12-23",
         "close": 3706.0
+      },
+      {
+        "date": "2026-12-24",
+        "close": 3684.0
       },
       {
         "date": "2026-12-25",
@@ -160221,6 +160947,10 @@
         "close": 745.0
       },
       {
+        "date": "2026-12-24",
+        "close": 743.7
+      },
+      {
         "date": "2026-12-25",
         "close": 746.8
       },
@@ -160421,6 +161151,10 @@
       {
         "date": "2026-12-23",
         "close": 11260.0
+      },
+      {
+        "date": "2026-12-24",
+        "close": 11075.0
       },
       {
         "date": "2026-12-25",
@@ -161061,6 +161795,10 @@
         "close": 28885.0
       },
       {
+        "date": "2026-12-24",
+        "close": 27155.0
+      },
+      {
         "date": "2026-12-25",
         "close": 27225.0
       },
@@ -161656,6 +162394,10 @@
       },
       {
         "date": "2026-12-23",
+        "close": 4429.0
+      },
+      {
+        "date": "2026-12-24",
         "close": 4429.0
       },
       {
@@ -162403,6 +163145,10 @@
       {
         "date": "2026-12-23",
         "close": 8270.0
+      },
+      {
+        "date": "2026-12-24",
+        "close": 8061.0
       },
       {
         "date": "2026-12-25",
@@ -163516,6 +164262,12 @@
       "cash_ratio": 3.59
     },
     {
+      "date": "2026-12-24",
+      "cash": 240125860,
+      "nav": 3781934240,
+      "cash_ratio": 6.35
+    },
+    {
       "date": "2026-12-25",
       "cash": 157455288,
       "nav": 3805657558,
@@ -163542,7 +164294,7 @@
   ],
   "unrealized_gains": {
     "baseline_date": "2026-03-27",
-    "total": -87004250,
+    "total": -86607550,
     "by_ticker": {
       "3064": {
         "avg_cost": 1894.41,
@@ -163565,9 +164317,9 @@
         "unrealized_pct": -38.47
       },
       "7936": {
-        "avg_cost": 4221.88,
-        "unrealized": -10058419,
-        "unrealized_pct": -7.2
+        "avg_cost": 4218.12,
+        "unrealized": -9933919,
+        "unrealized_pct": -7.11
       },
       "7202": {
         "avg_cost": 2235.5,
@@ -163575,9 +164327,9 @@
         "unrealized_pct": 0.29
       },
       "4568": {
-        "avg_cost": 2879.19,
-        "unrealized": 5541103,
-        "unrealized_pct": 4.72
+        "avg_cost": 2873.2,
+        "unrealized": 5785503,
+        "unrealized_pct": 4.94
       },
       "6702": {
         "avg_cost": 3424.18,
@@ -163590,9 +164342,9 @@
         "unrealized_pct": -6.2
       },
       "4519": {
-        "avg_cost": 7266.81,
-        "unrealized": -2337985,
-        "unrealized_pct": -2.12
+        "avg_cost": 7265.22,
+        "unrealized": -2313785,
+        "unrealized_pct": -2.1
       },
       "4543": {
         "avg_cost": 2551.53,
@@ -163695,9 +164447,9 @@
         "unrealized_pct": 33.45
       },
       "3563": {
-        "avg_cost": 5309.41,
-        "unrealized": -3567799,
-        "unrealized_pct": -8.62
+        "avg_cost": 5308.95,
+        "unrealized": -3564199,
+        "unrealized_pct": -8.61
       },
       "3774": {
         "avg_cost": 3668.22,
